@@ -20,22 +20,22 @@ if [ -e "$OUTPUT" ]; then
 fi
 
 mkdir -p "$OUTPUT"
-cp "$ROOT/build/CleanMac.dmg" "$OUTPUT/CleanMac.dmg"
-cp "$ROOT/releases/$TAG.en.html" "$OUTPUT/CleanMac.html"
-cp "$ROOT/releases/$TAG.es.html" "$OUTPUT/CleanMac.es.html"
-DOWNLOAD_URL="https://github.com/chitorlando/cleanmac/releases/download/$TAG/"
+cp "$ROOT/build/RocketMac.dmg" "$OUTPUT/RocketMac.dmg"
+cp "$ROOT/releases/$TAG.en.html" "$OUTPUT/RocketMac.html"
+cp "$ROOT/releases/$TAG.es.html" "$OUTPUT/RocketMac.es.html"
+DOWNLOAD_URL="https://github.com/chitorlando/rocketmac/releases/download/$TAG/"
 ARGS=(--download-url-prefix "$DOWNLOAD_URL" --release-notes-url-prefix "$DOWNLOAD_URL"
-      --link "https://github.com/chitorlando/cleanmac" --maximum-deltas 0)
+      --link "https://github.com/chitorlando/rocketmac" --maximum-deltas 0)
 
 if [ -n "${SPARKLE_PRIVATE_KEY:-}" ]; then
     # Standard input keeps the secret out of process arguments and log output.
     printf '%s' "$SPARKLE_PRIVATE_KEY" | "$TOOLS/generate_appcast" \
         --ed-key-file - "${ARGS[@]}" "$OUTPUT"
 else
-    "$TOOLS/generate_appcast" --account io.github.cleanmac "${ARGS[@]}" "$OUTPUT"
+    "$TOOLS/generate_appcast" --account "$SPARKLE_KEY_ACCOUNT" "${ARGS[@]}" "$OUTPUT"
 fi
 
 # Verify against the public key actually shipped in the app, not just the
 # signing key supplied by CI. A mismatched secret must never reach a release.
 swift "$ROOT/scripts/verify-update.swift" "$PLIST" "$OUTPUT" "$TAG"
-(cd "$OUTPUT" && shasum -a 256 CleanMac.dmg > SHA256SUMS.txt)
+(cd "$OUTPUT" && shasum -a 256 RocketMac.dmg > SHA256SUMS.txt)

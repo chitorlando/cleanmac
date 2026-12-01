@@ -7,7 +7,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-WORK_DIR="$(mktemp -d "${TMPDIR:-/tmp}/cleanmac-signing-dry-run.XXXXXX")"
+WORK_DIR="$(mktemp -d "${TMPDIR:-/tmp}/rocketmac-signing-dry-run.XXXXXX")"
 KEYCHAIN="$WORK_DIR/signing.keychain-db"
 cleanup() {
     security delete-keychain "$KEYCHAIN" 2>/dev/null || true

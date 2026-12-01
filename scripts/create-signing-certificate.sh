@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Creates CleanMac's self-signed code signing certificate. Run it once.
+# Creates RocketMac's self-signed code signing certificate. Run it once.
 #
 # Usage: create-signing-certificate.sh <output.p12>
 #
@@ -17,6 +17,8 @@ umask 077
 # macOS's LibreSSL: its .p12 files import with `security`, unlike the default
 # encryption of OpenSSL 3 from Homebrew.
 OPENSSL=/usr/bin/openssl
+# The name of the certificate in the repository's secrets, created before the
+# app was renamed to RocketMac. Only the name of a new certificate would change.
 COMMON_NAME="CleanMac Self-Signed"
 VALIDITY_DAYS=7300
 
@@ -32,7 +34,7 @@ if [ -e "$P12" ] || [ -e "$PASSWORD_FILE" ]; then
     exit 1
 fi
 
-WORK_DIR="$(mktemp -d "${TMPDIR:-/tmp}/cleanmac-certificate.XXXXXX")"
+WORK_DIR="$(mktemp -d "${TMPDIR:-/tmp}/rocketmac-certificate.XXXXXX")"
 trap 'rm -rf "$WORK_DIR"' EXIT
 
 "$OPENSSL" req -x509 -newkey rsa:3072 -sha256 -nodes -days "$VALIDITY_DAYS" \
@@ -59,10 +61,10 @@ Created "$COMMON_NAME", valid until $EXPIRY.
 
 Next steps:
   1. Add both to the repository's secrets:
-       base64 -i "$P12" | gh secret set CODESIGN_P12_BASE64 --repo chitorlando/cleanmac
-       gh secret set CODESIGN_P12_PASSWORD --repo chitorlando/cleanmac < "$PASSWORD_FILE"
+       base64 -i "$P12" | gh secret set CODESIGN_P12_BASE64 --repo chitorlando/rocketmac
+       gh secret set CODESIGN_P12_PASSWORD --repo chitorlando/rocketmac < "$PASSWORD_FILE"
   2. Keep both files in an offline backup, such as an encrypted disk, and nowhere in
      the repository. If they're lost, the next release has a new identity and users
-     have to grant CleanMac's permissions once more.
+     have to grant RocketMac's permissions once more.
   3. Delete the local copies after the backup.
 NEXT

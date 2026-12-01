@@ -56,7 +56,7 @@ jobs:
           echo "$architectures"
           for architecture in arm64 x86_64; do
             if ! grep -qw "$architecture" <<<"$architectures"; then
-              echo "::error::CleanMac.app lacks the $architecture architecture."
+              echo "::error::RocketMac.app lacks the $architecture architecture."
               exit 1
             fi
           done
@@ -87,7 +87,7 @@ jobs:
       - name: Upload app
         uses: actions/upload-artifact@v7
         with:
-          name: CleanMac-universal
+          name: RocketMac-universal
           path: build/RocketMac.app.zip
           if-no-files-found: error
           retention-days: 14

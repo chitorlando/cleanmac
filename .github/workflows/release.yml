@@ -10,7 +10,7 @@ permissions:
 # Serialize publications so an older build cannot replace the latest release
 # while a newer one is being uploaded. Never interrupt signing or publication.
 concurrency:
-  group: cleanmac-release
+  group: rocketmac-release
   cancel-in-progress: false
 
 jobs:
@@ -105,7 +105,7 @@ jobs:
       - name: Upload release artifacts
         uses: actions/upload-artifact@v7
         with:
-          name: CleanMac-${{ github.ref_name }}
+          name: RocketMac-${{ github.ref_name }}
           path: build/release/*
           if-no-files-found: error
           retention-days: 14
@@ -118,7 +118,7 @@ jobs:
           # A draft keeps the feed invisible until all assets are uploaded.
           # A rerun must not silently replace an already published update.
           gh release create "$GITHUB_REF_NAME" --verify-tag --draft \
-            --title "CleanMac ${GITHUB_REF_NAME#v}" \
+            --title "RocketMac ${GITHUB_REF_NAME#v}" \
             --notes-file releases/INSTALL.md \
             build/release/*
           gh release edit "$GITHUB_REF_NAME" --draft=false --latest

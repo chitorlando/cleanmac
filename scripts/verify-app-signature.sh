@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# Checks CleanMac.app's signature and prints its designated requirement, which
+# Checks RocketMac.app's signature and prints its designated requirement, which
 # is what macOS remembers permissions by.
 #
-# Usage: verify-app-signature.sh <CleanMac.app> [certificate SHA-1]
+# Usage: verify-app-signature.sh <RocketMac.app> [certificate SHA-1]
 #
-# With a certificate hash, also checks that the requirement names CleanMac's
+# With a certificate hash, also checks that the requirement names RocketMac's
 # bundle identifier and that certificate, so it stays the same across releases.
 set -euo pipefail
 
 if [ $# -lt 1 ] || [ $# -gt 2 ]; then
-    echo "Usage: $0 <CleanMac.app> [certificate SHA-1]" >&2
+    echo "Usage: $0 <RocketMac.app> [certificate SHA-1]" >&2
     exit 1
 fi
 APP="$1"

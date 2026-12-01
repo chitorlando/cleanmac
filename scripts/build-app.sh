@@ -5,7 +5,7 @@
 #
 # SIGN_IDENTITY picks the signing certificate, by name or SHA-1 hash. Without
 # it the app is signed ad hoc, which is all a local build needs. Releases use
-# CleanMac's self-signed certificate (see create-signing-certificate.sh).
+# RocketMac's self-signed certificate (see create-signing-certificate.sh).
 # SIGN_KEYCHAIN limits the search for that identity to one keychain file.
 #
 # Without architectures the app is built for this Mac only, which is the
