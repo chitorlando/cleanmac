@@ -1,0 +1,9 @@
+# Every pull request asks the maintainer for a review.
+*                       @chitorlando
+
+# Sensitive paths, kept with the maintainer even if other owners are added above:
+# they run with the release secrets or decide where updates come from.
+/.github/               @chitorlando
+/scripts/               @chitorlando
+/Support/Info.plist     @chitorlando
+/Package.swift          @chitorlando
