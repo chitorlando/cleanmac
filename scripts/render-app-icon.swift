@@ -7,7 +7,8 @@
 // it's optimized. It follows the app's visual language: a dark canvas lit by teal glows, a
 // white hull with a nose cone, fins and window in the mint of FeatureTheme.systemJunk, and a flame
 // in the warm colors of maintenance and large files that leaves a glowing trail and a few
-// speed lines behind. The shapes are bold so the rocket still reads at 16 px.
+// speed lines behind. The rocket stands alone on the canvas, with bold shapes and no stars
+// around it, so it still reads at 16 px.
 import AppKit
 import SwiftUI
 
@@ -238,62 +239,19 @@ struct Exhaust: View {
     }
 }
 
-/// Four-pointed star with concave sides.
-struct Sparkle: Shape {
-    func path(in rect: CGRect) -> Path {
-        let center = CGPoint(x: rect.midX, y: rect.midY)
-        let radius = min(rect.width, rect.height) / 2
-        let pinch = radius * 0.16
-        let tips = [
-            CGPoint(x: center.x, y: center.y - radius),
-            CGPoint(x: center.x + radius, y: center.y),
-            CGPoint(x: center.x, y: center.y + radius),
-            CGPoint(x: center.x - radius, y: center.y)
-        ]
-        let controls = [
-            CGPoint(x: center.x + pinch, y: center.y - pinch),
-            CGPoint(x: center.x + pinch, y: center.y + pinch),
-            CGPoint(x: center.x - pinch, y: center.y + pinch),
-            CGPoint(x: center.x - pinch, y: center.y - pinch)
-        ]
-        var path = Path()
-        path.move(to: tips[0])
-        for index in tips.indices {
-            path.addQuadCurve(to: tips[(index + 1) % tips.count], control: controls[index])
-        }
-        path.closeSubpath()
-        return path
-    }
-}
-
-/// The rocket with its exhaust, tilted to fly toward the top right, and a few stars.
+/// The rocket with its exhaust, tilted to fly toward the top right.
 struct Mark: View {
     /// The size of the rocket's design space, 3.2 px per unit.
     private let size = CGSize(width: 320, height: 960)
 
     var body: some View {
         ZStack {
-            star(size: 70, x: -250, y: -230)
-            star(size: 40, x: -120, y: -300)
-            star(size: 46, x: 270, y: 150)
-            ZStack {
-                Exhaust()
-                Rocket().shadow(color: .black.opacity(0.35), radius: 16, x: 10, y: 0)
-            }
-            .frame(width: size.width, height: size.height)
-            .rotationEffect(.degrees(45))
-            .offset(x: -98, y: 98)
+            Exhaust()
+            Rocket().shadow(color: .black.opacity(0.35), radius: 16, x: 10, y: 0)
         }
-    }
-
-    private func star(size: CGFloat, x: CGFloat, y: CGFloat) -> some View {
-        ZStack {
-            Sparkle().fill(IconColors.primary).blur(radius: size * 0.2)
-            Sparkle().fill(LinearGradient(colors: [.white, IconColors.primary], startPoint: .top, endPoint: .bottom))
-        }
-        .frame(width: size, height: size)
-        .offset(x: x, y: y)
-        .opacity(0.85)
+        .frame(width: size.width, height: size.height)
+        .rotationEffect(.degrees(45))
+        .offset(x: -98, y: 98)
     }
 }
 
