@@ -10,11 +10,11 @@ let infoPlistPath = URL(filePath: #filePath)
     .path
 
 let package = Package(
-    name: "CleanMac",
+    name: "RocketMac",
     defaultLocalization: "en",
     platforms: [.macOS(.v13)],
     products: [
-        .executable(name: "CleanMac", targets: ["RocketMacApp"])
+        .executable(name: "RocketMac", targets: ["RocketMacApp"])
     ],
     targets: [
         // Same binary target and checksum as Sparkle's official 2.10.1 manifest.

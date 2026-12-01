@@ -8,7 +8,7 @@ TAG="${1:?Usage: build-appcast.sh vMAJOR.MINOR.PATCH}"
 source "$ROOT/scripts/lib/sparkle.sh"
 TOOLS="${SPARKLE_TOOLS_DIR:-$(sparkle_artifacts_dir "$ROOT")/bin}"
 OUTPUT="$ROOT/build/release"
-PLIST="$ROOT/build/CleanMac.app/Contents/Info.plist"
+PLIST="$ROOT/build/RocketMac.app/Contents/Info.plist"
 VERSION="$(plutil -extract CFBundleShortVersionString raw -o - "$PLIST")"
 if [ "$TAG" != "v$VERSION" ]; then
     echo "Tag $TAG does not match the built app's version $VERSION." >&2

@@ -17,11 +17,11 @@ signing-dry-run:
 	./scripts/signing-dry-run.sh
 
 run:
-	./scripts/build-app.sh debug >/dev/null && open build/CleanMac.app
+	./scripts/build-app.sh debug >/dev/null && open build/RocketMac.app
 
 install: app
-	rm -rf /Applications/CleanMac.app
-	cp -R build/CleanMac.app /Applications/
+	rm -rf /Applications/RocketMac.app
+	cp -R build/RocketMac.app /Applications/
 
 strings:
 	./scripts/sync-strings.sh

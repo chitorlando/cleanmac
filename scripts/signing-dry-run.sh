@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rehearses the release signing locally: builds build/CleanMac.app signed with
+# Rehearses the release signing locally: builds build/RocketMac.app signed with
 # a throwaway self-signed certificate, checks it, and deletes the certificate
 # and its keychain. Nothing is published and the user's keychains are untouched.
 #
@@ -20,5 +20,5 @@ IDENTITY="$(CODESIGN_P12_PASSWORD="$(cat "$WORK_DIR/throwaway.p12.password")" \
     "$ROOT/scripts/import-signing-certificate.sh" "$WORK_DIR/throwaway.p12" "$KEYCHAIN")"
 
 SIGN_IDENTITY="$IDENTITY" SIGN_KEYCHAIN="$KEYCHAIN" "$ROOT/scripts/build-app.sh" release "$@" >/dev/null
-"$ROOT/scripts/verify-app-signature.sh" "$ROOT/build/CleanMac.app" "$IDENTITY"
-echo "Signed with a throwaway certificate, now deleted: $ROOT/build/CleanMac.app"
+"$ROOT/scripts/verify-app-signature.sh" "$ROOT/build/RocketMac.app" "$IDENTITY"
+echo "Signed with a throwaway certificate, now deleted: $ROOT/build/RocketMac.app"

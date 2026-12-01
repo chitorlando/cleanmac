@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Builds CleanMac.app from the Swift package and signs it for local use.
+# Builds RocketMac.app from the Swift package and signs it for local use.
 #
 # Usage: build-app.sh [configuration] [architecture...]
 #
@@ -17,7 +17,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 # shellcheck source=lib/sparkle.sh
 source "$ROOT/scripts/lib/sparkle.sh"
 CONFIGURATION="${1:-release}"
-APP_NAME="CleanMac"
+APP_NAME="RocketMac"
 APP_DIR="$ROOT/build/$APP_NAME.app"
 RESOURCES_DIR="$APP_DIR/Contents/Resources"
 

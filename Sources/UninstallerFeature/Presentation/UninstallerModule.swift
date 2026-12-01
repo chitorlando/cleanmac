@@ -52,7 +52,7 @@ public final class UninstallerModule: FeatureModule {
 
 public extension UninstallerModule {
     /// CleanMac's own bundle identifier, so it never offers to uninstall itself.
-    static let ownBundleIdentifier = "io.github.cleanmac"
+    static let ownBundleIdentifier = "io.github.rocketmac"
 
     /// Module wired to the apps and Library of the current user.
     static func live() -> UninstallerModule {

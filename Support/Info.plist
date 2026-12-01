@@ -5,13 +5,13 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>en</string>
     <key>CFBundleDisplayName</key>
-    <string>CleanMac</string>
+    <string>RocketMac</string>
     <key>CFBundleExecutable</key>
-    <string>CleanMac</string>
+    <string>RocketMac</string>
     <key>CFBundleIconFile</key>
     <string>AppIcon</string>
     <key>CFBundleIdentifier</key>
-    <string>io.github.cleanmac</string>
+    <string>io.github.rocketmac</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleLocalizations</key>
@@ -20,7 +20,7 @@
         <string>es</string>
     </array>
     <key>CFBundleName</key>
-    <string>CleanMac</string>
+    <string>RocketMac</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -38,7 +38,7 @@
     <key>NSHumanReadableCopyright</key>
     <string>Free software under the MIT License.</string>
     <key>SUFeedURL</key>
-    <string>https://github.com/chitorlando/cleanmac/releases/latest/download/appcast.xml</string>
+    <string>https://github.com/chitorlando/rocketmac/releases/latest/download/appcast.xml</string>
     <key>SUPublicEDKey</key>
     <string>msWwZdmavnIw7cFzS+kPOl64Yaly6JwD0UtdeluG8S4=</string>
     <key>SUAutomaticallyUpdate</key>

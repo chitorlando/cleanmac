@@ -3,7 +3,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-APP_DIR="$ROOT/build/CleanMac.app"
+APP_DIR="$ROOT/build/RocketMac.app"
 DMG_PATH="$ROOT/build/CleanMac.dmg"
 
 if [ ! -d "$APP_DIR" ]; then
@@ -14,7 +14,7 @@ codesign --verify --deep --strict "$APP_DIR"
 
 STAGING="$(mktemp -d "${TMPDIR:-/tmp}/cleanmac-dmg.XXXXXX")"
 trap 'rm -rf "$STAGING"' EXIT
-ditto "$APP_DIR" "$STAGING/CleanMac.app"
+ditto "$APP_DIR" "$STAGING/RocketMac.app"
 ln -s /Applications "$STAGING/Applications"
 
 hdiutil create -volname CleanMac -srcfolder "$STAGING" \

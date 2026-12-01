@@ -74,8 +74,8 @@ jobs:
       - name: Verify architectures and signatures
         run: |
           for executable in \
-            build/CleanMac.app/Contents/MacOS/CleanMac \
-            build/CleanMac.app/Contents/Frameworks/Sparkle.framework/Sparkle; do
+            build/RocketMac.app/Contents/MacOS/RocketMac \
+            build/RocketMac.app/Contents/Frameworks/Sparkle.framework/Sparkle; do
             architectures="$(lipo -archs "$executable")"
             for architecture in arm64 x86_64; do
               grep -qw "$architecture" <<<"$architectures"
@@ -84,7 +84,7 @@ jobs:
           # Prints the designated requirement. With the certificate it must be
           # the bundle identifier plus the certificate's hash, the same for
           # every release.
-          ./scripts/verify-app-signature.sh build/CleanMac.app "${SIGN_IDENTITY:-}"
+          ./scripts/verify-app-signature.sh build/RocketMac.app "${SIGN_IDENTITY:-}"
 
       - name: Remove signing keychain
         if: always()

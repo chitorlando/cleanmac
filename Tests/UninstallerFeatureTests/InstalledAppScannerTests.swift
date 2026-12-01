@@ -11,7 +11,7 @@ struct InstalledAppScannerTests {
     )
     private let alpha = AppBundleInfo(url: URL(filePath: "/Applications/Alpha.app"), bundleID: "com.example.alpha", name: "Alpha")
     private let beta = AppBundleInfo(url: URL(filePath: "/Applications/Beta.app"), bundleID: "com.example.beta", name: "Beta")
-    private let cleanMac = AppBundleInfo(url: URL(filePath: "/Applications/CleanMac.app"), bundleID: "io.github.cleanmac", name: "CleanMac")
+    private let rocketMac = AppBundleInfo(url: URL(filePath: "/Applications/RocketMac.app"), bundleID: "io.github.rocketmac", name: "RocketMac")
     private let unreadable = URL(filePath: "/Applications/Broken.app")
     /// An app outside the application folders.
     private let gamma = AppBundleInfo(url: URL(filePath: "/home/Downloads/Gamma.app"), bundleID: "com.example.gamma", name: "Gamma")
@@ -19,8 +19,8 @@ struct InstalledAppScannerTests {
     private func cache(_ name: String) -> URL { caches.url.appending(path: name) }
 
     private func makeScanner() -> InstalledAppScanner {
-        let apps = [alpha, beta, cleanMac]
-        let cacheItems = [cache("com.example.alpha"), cache("Alpha"), cache("com.example.beta.helper"), cache("CleanMac"), cache("Unrelated")]
+        let apps = [alpha, beta, rocketMac]
+        let cacheItems = [cache("com.example.alpha"), cache("Alpha"), cache("com.example.beta.helper"), cache("RocketMac"), cache("Unrelated")]
         return InstalledAppScanner(
             applicationFolders: [URL(filePath: "/Applications")],
             locator: FakeAppLocator(apps: apps.map(\.url) + [unreadable], appsElsewhere: [gamma.url]),
@@ -34,7 +34,7 @@ struct InstalledAppScannerTests {
                 cache("Alpha"): 30,
                 cache("com.example.beta.helper"): 50
             ]),
-            excludedBundleIDs: ["io.github.cleanmac"]
+            excludedBundleIDs: ["io.github.rocketmac"]
         )
     }
 
@@ -104,7 +104,7 @@ struct InstalledAppScannerTests {
 
         #expect(!scanner.canAnalyze(appAt: URL(filePath: "/home/Downloads/Gone.app")))
         #expect(!scanner.canAnalyze(appAt: unreadable))
-        #expect(!scanner.canAnalyze(appAt: cleanMac.url))
+        #expect(!scanner.canAnalyze(appAt: rocketMac.url))
     }
 
     @Test func listsOnceAnAppOfTheApplicationFoldersAskedForAgain() async {
