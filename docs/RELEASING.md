@@ -1,7 +1,7 @@
-# Publicar CleanMac sin cuenta de pago de Apple
+# Publicar RocketMac sin cuenta de pago de Apple
 
 La app se distribuye firmada con un certificado autofirmado gratuito, sin cuenta
-de pago de Apple, Developer ID ni notarización. El DMG contiene `CleanMac.app` y un
+de pago de Apple, Developer ID ni notarización. El DMG contiene `RocketMac.app` y un
 enlace a `/Applications`. Como no está notarizada, macOS sigue bloqueando la primera
 apertura hasta que se pulsa «Abrir igualmente»: las instrucciones están en
 `releases/INSTALL.md`.
@@ -14,15 +14,18 @@ instalada compruebe que la actualización procede del proyecto.
 
 La clave pública está en `Support/Info.plist`, en `SUPublicEDKey`. La privada se
 guarda en el Llavero de macOS, con la cuenta `io.github.cleanmac`, y en el secreto
-`SPARKLE_PRIVATE_KEY` del repositorio `chitorlando/cleanmac`.
+`SPARKLE_PRIVATE_KEY` del repositorio `chitorlando/rocketmac`. La cuenta conserva el
+identificador de CleanMac, el nombre de la app cuando se creó la clave: la clave no
+cambió con el nombre. Los scripts la toman de `SPARKLE_KEY_ACCOUNT`, en
+`scripts/lib/sparkle.sh`.
 
 Después de `swift package resolve`, las herramientas oficiales están en:
 
 ```text
-.build/artifacts/cleanmac/Sparkle/bin/
+.build/artifacts/rocketmac/Sparkle/bin/
 ```
 
-SwiftPM nombra esa carpeta como la de tu copia del repositorio: `cleanmac` en un
+SwiftPM nombra esa carpeta como la de tu copia del repositorio: `rocketmac` en un
 clon normal, otro nombre en un worktree. Los scripts la encuentran solos con
 `scripts/lib/sparkle.sh`; en los comandos de abajo, cámbiala si tu copia se llama
 de otra forma.
@@ -30,7 +33,7 @@ de otra forma.
 Para consultar la clave pública existente:
 
 ```bash
-.build/artifacts/cleanmac/Sparkle/bin/generate_keys --account io.github.cleanmac -p
+.build/artifacts/rocketmac/Sparkle/bin/generate_keys --account io.github.cleanmac -p
 ```
 
 Para configurar el secreto de GitHub desde el Llavero, con `gh` autenticado:
@@ -59,7 +62,7 @@ Firmada con un certificado, el requisito pasa a ser el identificador de la app y
 hash del certificado:
 
 ```text
-identifier "io.github.cleanmac" and certificate leaf = H"…"
+identifier "io.github.rocketmac" and certificate leaf = H"…"
 ```
 
 Ese requisito es el mismo en todas las versiones firmadas con el mismo certificado,
@@ -69,9 +72,9 @@ certificado autofirmado basta, aunque no evita el paso de «Abrir igualmente».
 Para crearlo, ejecuta una sola vez y guarda los archivos fuera del repositorio:
 
 ```bash
-./scripts/create-signing-certificate.sh ~/Desktop/CleanMac-signing.p12
-base64 -i ~/Desktop/CleanMac-signing.p12 | gh secret set CODESIGN_P12_BASE64 --repo chitorlando/cleanmac
-gh secret set CODESIGN_P12_PASSWORD --repo chitorlando/cleanmac < ~/Desktop/CleanMac-signing.p12.password
+./scripts/create-signing-certificate.sh ~/Desktop/RocketMac-signing.p12
+base64 -i ~/Desktop/RocketMac-signing.p12 | gh secret set CODESIGN_P12_BASE64 --repo chitorlando/rocketmac
+gh secret set CODESIGN_P12_PASSWORD --repo chitorlando/rocketmac < ~/Desktop/RocketMac-signing.p12.password
 ```
 
 El script usa OpenSSL, no modifica el Llavero y nunca imprime la clave ni la
@@ -95,7 +98,7 @@ Para ensayar la firma sin secretos:
 make signing-dry-run
 ```
 
-Crea un certificado desechable en un llavero temporal, compila `build/CleanMac.app`
+Crea un certificado desechable en un llavero temporal, compila `build/RocketMac.app`
 firmada con él, la comprueba y borra el certificado y el llavero.
 
 ### Compatibilidad con Sparkle
@@ -103,7 +106,7 @@ firmada con él, la comprueba y borra el certificado y el llavero.
 Sparkle 2.10.1 acepta el cambio de firma, según su código fuente
 (`SUUpdateValidator.m` y `SUCodeSigningVerifier.m`):
 
-- CleanMac tiene `SUVerifyUpdateBeforeExtraction`, así que Sparkle valida primero
+- RocketMac tiene `SUVerifyUpdateBeforeExtraction`, así que Sparkle valida primero
   la firma EdDSA del DMG con la clave pública de la app instalada. Después de
   extraerlo solo exige que la app nueva tenga una firma de código válida. No compara
   su identidad con la anterior, de modo que pasar de la 0.1.0, ad hoc, a una versión
@@ -120,6 +123,40 @@ Sparkle 2.10.1 acepta el cambio de firma, según su código fuente
 Por eso **no se pueden cambiar a la vez la clave EdDSA y el certificado**: una de
 las dos firmas debe seguir siendo la de la versión instalada.
 
+### Cambio de nombre de CleanMac a RocketMac
+
+La app se llamaba CleanMac, con el identificador `io.github.cleanmac`, hasta la 1.0.0
+(build 1002). RocketMac cambió el nombre y el identificador, `io.github.rocketmac`, y
+conservó la clave EdDSA y el certificado, que sigue llamándose «CleanMac Self-Signed»:
+el nombre solo cambiaría con un certificado nuevo.
+
+- **Sparkle de CleanMac no puede instalar RocketMac.** Al extraer la actualización
+  busca la app nueva por el nombre o por el identificador de la instalada, y cambiaron
+  los dos. Por eso `scripts/build-appcast.sh` publica cada versión como *informativa*
+  para las builds anteriores a `RENAME_BUILD_NUMBER` (1003):
+
+  ```xml
+  <link>https://github.com/chitorlando/rocketmac/releases/tag/vX.Y.Z</link>
+  <sparkle:informationalUpdate>
+      <sparkle:belowVersion>1003</sparkle:belowVersion>
+  </sparkle:informationalUpdate>
+  ```
+
+  Sparkle compara `belowVersion` con el `CFBundleVersion` de la app instalada
+  (`SPUAppcastItemStateResolver.m`), y CleanMac lleva Sparkle 2.10.1, que lo admite
+  desde la 2.1. En CleanMac, el aviso muestra la versión con un botón que abre el
+  `<link>`, la página de la versión, en lugar de instalarla. RocketMac la instala con
+  normalidad. `scripts/verify-update.swift` comprueba ambos elementos y que la build
+  publicada no sea menor que `RENAME_BUILD_NUMBER`. No cambies ese valor: sirve para
+  cualquier copia de CleanMac que busque actualizaciones más adelante.
+- **Los permisos se piden una vez más.** El requisito designado incluye el
+  identificador, así que macOS trata RocketMac como una app nueva.
+- **Los ajustes se copian solos.** En su primer inicio, RocketMac copia del dominio
+  `io.github.cleanmac` los ajustes de CleanMac 1.0.0 (`LegacySettings`) y deja una
+  marca para no repetirlo. El dominio antiguo no se modifica.
+- Las notas de la primera versión de RocketMac deben explicar el cambio a quien llega
+  desde CleanMac: descargarla, conceder otra vez los permisos y borrar CleanMac.
+
 ### Con un Developer ID
 
 Si algún día hay cuenta de Apple Developer, la firma con Developer ID y la
@@ -135,7 +172,7 @@ concederán los permisos una última vez.
 3. Crea y sube el tag sobre ese commit:
 
 ```bash
-git tag -a v0.1.0 -m "CleanMac 0.1.0"
+git tag -a v0.1.0 -m "RocketMac 0.1.0"
 git push origin v0.1.0
 ```
 
@@ -160,8 +197,8 @@ Publica siempre las versiones en orden creciente.
 
 ## URLs públicas
 
-- Descarga: `https://github.com/chitorlando/cleanmac/releases/latest/download/CleanMac.dmg`
-- Feed: `https://github.com/chitorlando/cleanmac/releases/latest/download/appcast.xml`
+- Descarga: `https://github.com/chitorlando/rocketmac/releases/latest/download/RocketMac.dmg`
+- Feed: `https://github.com/chitorlando/rocketmac/releases/latest/download/appcast.xml`
 
 No hace falta habilitar GitHub Pages ni mantener un servidor. El feed de cada
 Release contiene la versión actual y apunta a su DMG con una URL específica del
@@ -176,7 +213,7 @@ conservar también entradas anteriores compatibles en el feed.
 make dmg
 ```
 
-Genera `build/CleanMac.dmg` universal sin certificado de Apple. Para volver a
+Genera `build/RocketMac.dmg` universal sin certificado de Apple. Para volver a
 empaquetar una app ya compilada: `./scripts/build-dmg.sh`.
 
 Para ensayar la publicación con la clave del Llavero:
@@ -185,7 +222,7 @@ Para ensayar la publicación con la clave del Llavero:
 ./scripts/build-appcast.sh v0.1.0
 ```
 
-El tag debe coincidir con la versión de `build/CleanMac.app`. El resultado va a
+El tag debe coincidir con la versión de `build/RocketMac.app`. El resultado va a
 `build/release/`; mueve esa carpeta aparte antes de repetir el comando. No se
 publica nada automáticamente al ejecutar estos scripts locales.
 
