@@ -3,6 +3,7 @@ import RocketMacUI
 import Combine
 import DiskMapFeature
 import DuplicatesFeature
+import Foundation
 import LargeFilesFeature
 import LoginItemsFeature
 import MaintenanceFeature
@@ -19,6 +20,16 @@ enum AppComposition {
     /// What the user chose in the Settings window, kept in the defaults of the app.
     static func makePreferences() -> Preferences {
         Preferences(storage: UserDefaultsPreferenceStorage.standard())
+    }
+
+    /// Brings over what the user chose in CleanMac, the app's former name and defaults
+    /// domain, the first time RocketMac launches. Run it before anything reads the settings.
+    static func importLegacySettings() {
+        guard let defaults = UserDefaults(suiteName: LegacySettings.domainName) else { return }
+        LegacySettings.migration.run(
+            from: UserDefaultsPreferenceStorage(defaults: defaults, domainName: LegacySettings.domainName),
+            into: UserDefaultsPreferenceStorage.standard()
+        )
     }
 
     static func makeModules(preferences: Preferences) -> [any FeatureModule] {

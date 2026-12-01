@@ -159,7 +159,7 @@ let package = Package(
             name: "OnboardingFeatureTests",
             dependencies: ["OnboardingFeature", "RocketMacCore"]
         ),
-        .testTarget(name: "RocketMacAppTests", dependencies: ["RocketMacApp", "RocketMacCore", "RocketMacUI"]),
+        .testTarget(name: "RocketMacAppTests", dependencies: ["RocketMacApp", "RocketMacCore", "RocketMacUI", "MonitorFeature"]),
         .testTarget(name: "RocketMacUITests", dependencies: ["RocketMacUI", "RocketMacCore"]),
         .testTarget(name: "LocalizationTests")
     ]

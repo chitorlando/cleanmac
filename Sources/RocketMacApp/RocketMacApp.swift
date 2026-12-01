@@ -21,6 +21,7 @@ struct RocketMacApp: App {
     private let soundEffectPlayback: AnyCancellable
 
     init() {
+        AppComposition.importLegacySettings()
         let preferences = AppComposition.makePreferences()
         let modules = AppComposition.makeModules(preferences: preferences)
         let menuBarMonitor = AppComposition.makeMenuBarMonitor(modules: modules)
