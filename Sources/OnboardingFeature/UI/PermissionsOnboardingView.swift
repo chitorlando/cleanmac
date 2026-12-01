@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Full-window welcome that explains the permissions CleanMac uses and sends the user to grant

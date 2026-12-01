@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// A glass card with an icon and a title on top, like every section of the monitor.

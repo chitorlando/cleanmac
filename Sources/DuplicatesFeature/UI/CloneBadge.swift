@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Marks a copy that shares its data with another file, so removing it frees little or no space.

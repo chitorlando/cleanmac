@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 import os
 import SystemJunkFeature

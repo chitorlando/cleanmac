@@ -1,5 +1,5 @@
-import CleanMacCore
-import CleanMacUI
+import RocketMacCore
+import RocketMacUI
 import SwiftUI
 
 /// One group of duplicates in the list, with the space it can free, or a badge when its copies are all clones.

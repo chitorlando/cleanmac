@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Decides which items of the disk map can be moved to the Trash.

@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Search box, "Select duplicates" checkbox and sort menu above the list of groups.

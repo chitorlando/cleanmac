@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Filters on the left and the list of files on the right, where the user picks what to remove

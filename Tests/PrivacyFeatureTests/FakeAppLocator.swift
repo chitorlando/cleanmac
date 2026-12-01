@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// `AppLocating` that knows a fixed set of apps by bundle identifier.

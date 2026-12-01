@@ -1,5 +1,5 @@
 import AppKit
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// List of findings where the user decides what to remove, and confirms it before it's removed.

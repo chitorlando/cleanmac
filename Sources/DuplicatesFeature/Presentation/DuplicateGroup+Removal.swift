@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 extension DuplicateGroup {
     /// The group without the removed copies, or `nil` when fewer than two copies remain.

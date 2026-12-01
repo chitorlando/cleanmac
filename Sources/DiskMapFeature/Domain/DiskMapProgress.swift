@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// How far a disk map scan has gone.
 public struct DiskMapProgress: Hashable, Sendable {

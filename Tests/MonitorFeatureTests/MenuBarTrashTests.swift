@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 @testable import MonitorFeature
 import Testing

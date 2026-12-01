@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Treats every direct child of a set of folders as a removable item.

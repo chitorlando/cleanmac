@@ -1,5 +1,5 @@
-import CleanMacCore
-import CleanMacUI
+import RocketMacCore
+import RocketMacUI
 import DuplicatesFeature
 import Foundation
 import Testing

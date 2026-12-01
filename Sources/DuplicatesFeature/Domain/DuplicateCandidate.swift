@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// A file that may have identical copies, with the metadata read once for it.
 struct DuplicateCandidate: Sendable {

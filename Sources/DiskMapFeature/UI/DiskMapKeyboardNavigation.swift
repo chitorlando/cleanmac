@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Lets the keyboard drive the disk map as soon as it appears: ↑ and ↓ move through the

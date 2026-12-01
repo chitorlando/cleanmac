@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Measures an app bundle and its leftovers on disk.

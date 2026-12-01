@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Turns the facts of a signature and Gatekeeper's verdict into how far it can be trusted.
 public enum SignatureClassifier {

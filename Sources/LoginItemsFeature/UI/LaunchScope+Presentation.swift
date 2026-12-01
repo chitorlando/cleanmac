@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import SwiftUI
 
 /// How each scope is introduced in the list.

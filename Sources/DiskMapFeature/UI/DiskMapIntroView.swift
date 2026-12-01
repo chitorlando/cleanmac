@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Welcome state with the main scan button and a word on Full Disk Access.

@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Shown in the list instead of the space of a group whose copies all share the same data.

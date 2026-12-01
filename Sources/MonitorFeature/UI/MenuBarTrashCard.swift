@@ -1,5 +1,5 @@
-import CleanMacCore
-import CleanMacUI
+import RocketMacCore
+import RocketMacUI
 import SwiftUI
 
 /// The Trash in the menu of the menu bar monitor: what it holds, and a button that empties it

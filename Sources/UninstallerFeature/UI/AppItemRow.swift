@@ -1,5 +1,5 @@
-import CleanMacCore
-import CleanMacUI
+import RocketMacCore
+import RocketMacUI
 import SwiftUI
 
 /// One file of the focused app, flagged when another copy of the app shares it, or when

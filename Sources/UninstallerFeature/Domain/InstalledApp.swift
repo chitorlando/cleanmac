@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// An installed app with everything that must be removed to uninstall it completely.
 public struct InstalledApp: Identifiable, Hashable, Sendable {

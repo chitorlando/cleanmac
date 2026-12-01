@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Small capsule beside the title of a filter group with the option that shows every file.

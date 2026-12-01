@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// A process with its app's icon and name, and what it uses in the chosen order.

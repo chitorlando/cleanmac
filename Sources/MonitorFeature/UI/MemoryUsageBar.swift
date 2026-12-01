@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// The installed memory as a bar, with the parts in use split as Activity Monitor does: app

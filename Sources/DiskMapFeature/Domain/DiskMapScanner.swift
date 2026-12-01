@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Walks a folder in the background, reporting how much it has measured, and ends with the map of its contents.

@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Denser version of `SelectableRowStyle` for filter options, so every group of the

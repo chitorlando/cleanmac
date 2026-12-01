@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Groups of duplicates on the left and the copies of the focused group on the right,

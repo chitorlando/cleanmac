@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Large icon, name, version, bundle ID and total size of the focused app.

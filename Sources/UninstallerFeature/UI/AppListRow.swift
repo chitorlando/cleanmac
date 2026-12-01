@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// One installed app in the list. Clicking it shows its details; the checkbox selects it.

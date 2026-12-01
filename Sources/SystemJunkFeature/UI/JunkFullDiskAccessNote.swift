@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Says that macOS keeps CleanMac out of a junk category, with a way to give it Full Disk Access.

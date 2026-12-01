@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Walks the home folder, or one folder of it, in the background and reports the groups of

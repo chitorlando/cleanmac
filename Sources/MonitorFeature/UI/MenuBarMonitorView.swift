@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// The menu of the monitor in the menu bar: processor and memory use, the space left on the

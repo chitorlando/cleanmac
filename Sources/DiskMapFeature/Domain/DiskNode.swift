@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// One item of the disk map, with the space it takes up and, for folders, what's inside.

@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Steps the system junk screen goes through.
 public enum SystemJunkPhase: Equatable, Sendable {

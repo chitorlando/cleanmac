@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// A launchd property list that starts something at login, at startup or in the background.

@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Remembers what was worked out from the selection for each app of a list, so that a change

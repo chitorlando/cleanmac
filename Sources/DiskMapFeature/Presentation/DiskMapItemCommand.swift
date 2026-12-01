@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 
 /// Something the user can do with an item of the disk map, from its row or its context menu.
 enum DiskMapItemCommand: Equatable, Identifiable, Sendable {

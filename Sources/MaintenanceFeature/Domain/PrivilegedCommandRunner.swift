@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Runs every job as root from one AppleScript process. macOS asks for the administrator

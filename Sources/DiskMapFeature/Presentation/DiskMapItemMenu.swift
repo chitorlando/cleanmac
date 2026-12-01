@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 
 /// What the context menu of an item of the disk map offers.
 ///

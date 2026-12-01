@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// The small items of the focused folder, counted together, in the gray of their slice.

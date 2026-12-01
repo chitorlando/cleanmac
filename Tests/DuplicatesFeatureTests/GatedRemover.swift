@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Removes nothing and holds every removal until `open()` is called, even if the task is cancelled.

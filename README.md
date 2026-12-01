@@ -192,8 +192,8 @@ El proyecto es un paquete de Swift dividido en módulos con una sola responsabil
 
 ```
 Sources/
-├── CleanMacCore/         Lógica sin interfaz: recorrido de archivos, tamaños, selección, Papelera, procesos, navegadores e ítems de launchd
-├── CleanMacUI/           Sistema de diseño, componentes comunes y contrato de las funciones
+├── RocketMacCore/         Lógica sin interfaz: recorrido de archivos, tamaños, selección, Papelera, procesos, navegadores e ítems de launchd
+├── RocketMacUI/           Sistema de diseño, componentes comunes y contrato de las funciones
 ├── SystemJunkFeature/    Basura del sistema
 ├── PrivacyFeature/       Privacidad
 ├── UninstallerFeature/   Desinstalador
@@ -206,11 +206,11 @@ Sources/
 ├── LoginItemsFeature/    Ítems de inicio
 ├── MonitorFeature/       Monitor
 ├── OnboardingFeature/    Bienvenida y permisos de la primera vez
-└── CleanMacApp/          Punto de entrada, barra lateral y composición de dependencias
+└── RocketMacApp/          Punto de entrada, barra lateral y composición de dependencias
 ```
 
 Cada función es un módulo con su dominio, su presentación y su interfaz, y depende solo de
-`CleanMacCore` y `CleanMacUI`:
+`RocketMacCore` y `RocketMacUI`:
 
 - **`FeatureModule`** es el contrato que implementa cada función: identificador, título, icono, tema,
   sección, la vista que muestra y los sonidos de sus momentos clave, que la app reproduce.

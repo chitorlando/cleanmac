@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// The login items grouped by scope, where the user picks the agents to remove and confirms

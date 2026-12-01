@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import OnboardingFeature
 import Testing
 

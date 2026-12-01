@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Gives fixed readings of the Trash, one per read, and notes whether each was taken on the

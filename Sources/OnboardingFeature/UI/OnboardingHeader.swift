@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Welcome on the first launch, or a plain title when the screen is opened again.

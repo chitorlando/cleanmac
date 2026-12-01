@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Dispatch
 import Foundation
 import os

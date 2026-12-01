@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// The direct children of every leftover location, listed once and shared by all apps.

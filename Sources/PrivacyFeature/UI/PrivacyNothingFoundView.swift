@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Shown when no caches were found. It doesn't say the browsers have none: Safari keeps most

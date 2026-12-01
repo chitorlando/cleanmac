@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Starts with a status and answers a request with another, never asking anyone.
 final class FakeFinderAutomation: FinderAutomationAuthorizing, @unchecked Sendable {

@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Combine
 import DuplicatesFeature
 import Foundation

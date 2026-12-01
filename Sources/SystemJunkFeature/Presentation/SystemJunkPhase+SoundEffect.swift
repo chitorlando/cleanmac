@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 public extension SystemJunkPhase {
     /// The sound effect that marks the move from this phase to `next`: the end of a scan,

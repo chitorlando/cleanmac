@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// One item of the focused folder: checkbox, icon in its branch's color, name with its number

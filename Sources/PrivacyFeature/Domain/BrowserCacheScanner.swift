@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Finds and measures the cache folders of every installed browser in a catalog.

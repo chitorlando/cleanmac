@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Why a maintenance task did not complete. The presentation layer turns it into user-facing text.

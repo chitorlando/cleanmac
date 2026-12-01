@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Breadcrumbs of the focused folder, with its size and number of files, and a note when some

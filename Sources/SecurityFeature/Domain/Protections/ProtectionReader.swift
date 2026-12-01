@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Reads how each protection is set with the tools and files macOS reports it with.

@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Steps the login items screen goes through.
 public enum LoginItemsPhase: Equatable, Sendable {

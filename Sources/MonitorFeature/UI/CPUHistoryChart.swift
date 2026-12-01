@@ -1,5 +1,5 @@
 import Charts
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Processor use over the last readings, oldest on the left, user time stacked on system time.

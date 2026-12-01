@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Marks a leftover that macOS protects, so moving it to the Trash may need Full Disk Access.

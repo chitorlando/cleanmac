@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// A file that matches the large-file criteria, ready for the user to review.

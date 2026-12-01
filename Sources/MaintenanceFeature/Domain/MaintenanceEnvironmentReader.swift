@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Builds the `MaintenanceEnvironment` of this Mac from the file system.

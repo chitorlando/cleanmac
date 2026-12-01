@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Leftovers attributed to more than one installed app, such as the data of two copies

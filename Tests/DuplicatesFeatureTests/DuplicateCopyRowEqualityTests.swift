@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 @testable import DuplicatesFeature
 import SwiftUI
 import Testing

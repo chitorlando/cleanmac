@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import DuplicatesFeature
 import Foundation
 import Testing

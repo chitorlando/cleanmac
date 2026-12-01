@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// The items of one scope, as the list groups them.
 public struct LoginItemSection: Identifiable, Equatable, Sendable {

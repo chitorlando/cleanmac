@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Combine
 
 /// Records each sound effect a publisher sends from now on, in order, for as long as it's kept.

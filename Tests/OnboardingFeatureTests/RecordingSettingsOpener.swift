@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Remembers which panes it was asked to open instead of opening System Settings.
 final class RecordingSettingsOpener: PermissionSettingsOpening, @unchecked Sendable {

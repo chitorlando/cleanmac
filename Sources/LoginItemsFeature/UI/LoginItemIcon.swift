@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// The owner app's icon or, without an owner, a symbol for agents and daemons.

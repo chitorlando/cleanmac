@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Steps the disk map screen goes through.
 public enum DiskMapPhase: Equatable, Sendable {

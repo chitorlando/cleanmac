@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Selects whole apps without ever picking a shared leftover automatically.
 ///

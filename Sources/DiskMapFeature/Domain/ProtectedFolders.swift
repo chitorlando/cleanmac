@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Folders that a scan stays out of until CleanMac has Full Disk Access.

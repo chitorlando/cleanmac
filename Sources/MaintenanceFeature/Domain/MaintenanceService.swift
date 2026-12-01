@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import Foundation
 
 /// Runs the chosen maintenance tasks in order, continuing past individual failures.

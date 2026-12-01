@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// The browsers with caches, where the user decides what to clear, and confirms it before it's cleared.

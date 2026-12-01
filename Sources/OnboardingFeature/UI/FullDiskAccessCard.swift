@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Full Disk Access: what it's for, a live status and the way to System Settings.

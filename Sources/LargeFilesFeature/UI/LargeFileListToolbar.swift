@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// "Select all" checkbox, search box and sort menu above the list of files.

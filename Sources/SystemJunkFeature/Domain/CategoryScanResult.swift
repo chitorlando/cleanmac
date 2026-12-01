@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Items found for one junk category.
 public struct CategoryScanResult: Identifiable, Sendable {

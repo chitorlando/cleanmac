@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Right pane: the copies of the focused group, or a hint when none is focused.
