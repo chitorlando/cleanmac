@@ -14,6 +14,11 @@ cuenta de GitHub ni una cuenta Apple Developer para instalarla.
 4. Espera a que termine la copia y expulsa el volumen **RocketMac** desde Finder.
 5. Abre la carpeta **Aplicaciones** e inicia RocketMac desde allí.
 
+El DMG muestra la dirección del arrastre y recuerda abrir la copia instalada.
+La app original sigue visible en la ventana del instalador después de copiarla;
+Finder puede terminar tan rápido que no muestre una barra de progreso. Comprueba
+el resultado abriendo **Aplicaciones → RocketMac**.
+
 Una vez instalada, puedes borrar el archivo `.dmg` de Descargas. La copia que
 usas está en Aplicaciones. No ejecutes la app directamente desde el DMG: ese
 volumen es de solo lectura y Sparkle no puede reemplazar esa copia para actualizarla.
