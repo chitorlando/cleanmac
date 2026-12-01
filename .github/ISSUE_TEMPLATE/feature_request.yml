@@ -1,0 +1,21 @@
+name: Idea
+description: Propón una función o una mejora. / Suggest a feature or an improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qué problema resuelve / What problem it solves
+      description: Cuéntalo desde lo que quieres conseguir en tu Mac. / Describe it from what you want to achieve on your Mac.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Cómo te imaginas la solución / How you picture the solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas que probaste / Alternatives you tried

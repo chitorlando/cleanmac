@@ -274,11 +274,10 @@ y el inglés no.
 ## Contribuir
 
 Las contribuciones son bienvenidas. Abre un issue para comentar la idea antes de un pull request grande.
+La [guía de contribución](CONTRIBUTING.md) explica cómo preparar el cambio y qué se revisa.
 
-- `main` está protegida: todo entra por pull request, la CI «Build and test» debe pasar
-  y la rama debe estar al día con `main`.
-- Haz commits pequeños, uno por cambio, con mensajes en inglés, y añade tests para la lógica nueva.
-- Escribe los textos en inglés y en español, y sincroniza los catálogos con `make strings`.
+Si encuentras un fallo de seguridad, no abras un issue: repórtalo en privado como indica
+[SECURITY.md](SECURITY.md).
 
 ## Licencia
 
