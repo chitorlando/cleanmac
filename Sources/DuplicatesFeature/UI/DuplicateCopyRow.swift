@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// One copy of the focused group: checkbox, name and badges, folder and creation date, a button to show

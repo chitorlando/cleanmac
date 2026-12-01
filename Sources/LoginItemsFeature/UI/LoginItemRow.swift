@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// One login item: a checkbox for the user's agents or a lock for shared items, with

@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// An app whose signature needs a look: what is wrong with it, who signed it and what to do.

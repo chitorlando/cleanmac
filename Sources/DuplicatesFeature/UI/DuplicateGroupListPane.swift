@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Left pane: the searchable, sorted list of groups of duplicates.

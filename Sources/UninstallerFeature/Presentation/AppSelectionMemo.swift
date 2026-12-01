@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Remembers what was worked out from the selection for each app of a list, so that a change
 /// to a few items only repeats the work for the apps that list them.

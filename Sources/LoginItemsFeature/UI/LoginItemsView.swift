@@ -1,5 +1,5 @@
-import CleanMacCore
-import CleanMacUI
+import RocketMacCore
+import RocketMacUI
 import SwiftUI
 
 /// Root screen of the feature. Shows the view that matches the current phase and, above it,

@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Items found for one junk category.
 public struct CategoryScanResult: Identifiable, Sendable {
@@ -7,7 +7,7 @@ public struct CategoryScanResult: Identifiable, Sendable {
     /// What the review shows about some items besides their file, such as the volume a Trash
     /// bin is on.
     public let details: [CleanableItem.ID: JunkItemDetail]
-    /// Whether macOS kept the scan out of the category's folders until CleanMac has Full Disk
+    /// Whether macOS kept the scan out of the category's folders until RocketMac has Full Disk
     /// Access, so what they hold is unknown rather than nothing.
     public let needsFullDiskAccess: Bool
 
@@ -26,7 +26,7 @@ public struct CategoryScanResult: Identifiable, Sendable {
         self.needsFullDiskAccess = needsFullDiskAccess
     }
 
-    /// A category whose folders macOS kept the scan out of, until CleanMac has Full Disk Access.
+    /// A category whose folders macOS kept the scan out of, until RocketMac has Full Disk Access.
     public static func unreadable(_ category: JunkCategory) -> CategoryScanResult {
         CategoryScanResult(category: category, items: [], needsFullDiskAccess: true)
     }

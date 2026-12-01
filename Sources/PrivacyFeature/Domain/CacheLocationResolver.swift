@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Turns cache locations into the folders that exist in a user's Library.
 public struct CacheLocationResolver: Sendable {

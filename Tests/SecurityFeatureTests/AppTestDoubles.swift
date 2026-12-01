@@ -1,6 +1,6 @@
-import CleanMacCore
 import Foundation
 import os
+import RocketMacCore
 import SecurityFeature
 
 /// A folder tree in memory: each folder's path with the names of its items.

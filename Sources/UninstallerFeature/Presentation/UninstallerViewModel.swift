@@ -1,6 +1,6 @@
-import CleanMacCore
 import Combine
 import Foundation
+import RocketMacCore
 
 /// Coordinates loading, browsing, selection and removal for the uninstaller screen.
 ///

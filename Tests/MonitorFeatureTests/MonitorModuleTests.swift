@@ -1,6 +1,6 @@
-import CleanMacCore
-import CleanMacUI
 import MonitorFeature
+import RocketMacCore
+import RocketMacUI
 import Testing
 
 @MainActor

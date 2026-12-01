@@ -1,5 +1,5 @@
-import CleanMacUI
 @testable import DiskMapFeature
+import RocketMacUI
 import Testing
 
 struct DiskMapItemMenuTests {

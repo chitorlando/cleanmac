@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Treats every direct child of a set of folders as a removable item.
 public struct DirectoryJunkScanner: JunkScanner {

@@ -1,5 +1,5 @@
-import CleanMacUI
 import Foundation
+import RocketMacUI
 import SwiftUI
 
 /// One protection: how it's set, why that matters and, when it needs attention, the way to

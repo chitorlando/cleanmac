@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// A file or folder an app keeps in the user's Library.
 public struct Leftover: Identifiable, Hashable, Sendable {

@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// What the user can choose about the monitor.
 public enum MonitorSettings {

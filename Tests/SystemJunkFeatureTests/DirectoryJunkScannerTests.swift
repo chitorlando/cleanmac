@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 import SystemJunkFeature
 import Testing
 
@@ -41,7 +41,7 @@ struct DirectoryJunkScannerTests {
     }
 
     @Test func skipsEveryCacheThatHoldsSyncStateAndItsOwn() async {
-        let kept = SyncStateCaches.names.union(["io.github.cleanmac"])
+        let kept = SyncStateCaches.names.union(["io.github.rocketmac"])
         let children = Dictionary(uniqueKeysWithValues: kept.map { ($0, Int64(900)) })
         let scanner = makeScanner(children: children.merging(["com.example.app": 100]) { $1 }, exclusions: .standard)
 

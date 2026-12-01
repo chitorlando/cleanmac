@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// The items of one scope, with a checkbox for the whole section when they can be removed.

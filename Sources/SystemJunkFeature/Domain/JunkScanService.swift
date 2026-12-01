@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Runs every scanner in parallel and reports each category as soon as it finishes.
 public struct JunkScanService: Sendable {

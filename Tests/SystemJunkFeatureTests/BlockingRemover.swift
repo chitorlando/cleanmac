@@ -1,7 +1,7 @@
-import CleanMacCore
 import Dispatch
 import Foundation
 import os
+import RocketMacCore
 
 /// Removes nothing and blocks every removal until `release()` is called, even if the task is cancelled.
 final class BlockingRemover: ItemRemoving {

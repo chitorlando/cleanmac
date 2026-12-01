@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// What the user can choose about the large files scan.
 public enum LargeFilesSettings {

@@ -1,6 +1,6 @@
-import CleanMacCore
 import Foundation
 import LoginItemsFeature
+import RocketMacCore
 import Testing
 
 /// An item is orphaned when what it runs is gone, and only then.

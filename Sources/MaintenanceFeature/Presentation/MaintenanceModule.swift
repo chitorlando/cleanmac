@@ -1,7 +1,7 @@
-import CleanMacCore
-import CleanMacUI
 import Combine
 import Foundation
+import RocketMacCore
+import RocketMacUI
 import SwiftUI
 
 /// Entry point of the maintenance feature for the app shell.

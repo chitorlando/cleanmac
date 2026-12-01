@@ -1,6 +1,6 @@
-import CleanMacCore
 import DiskMapFeature
 import Foundation
+import RocketMacCore
 import Testing
 
 struct DiskTreeBuilderTests {

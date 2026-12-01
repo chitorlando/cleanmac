@@ -5,7 +5,7 @@ import Testing
 struct CatalogFile: Sendable, CustomTestStringConvertible {
     let url: URL
 
-    /// Name of the module that owns the catalog, such as `CleanMacUI`.
+    /// Name of the module that owns the catalog, such as `RocketMacUI`.
     var moduleName: String {
         url.deletingLastPathComponent().deletingLastPathComponent().lastPathComponent
     }

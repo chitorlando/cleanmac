@@ -1,7 +1,7 @@
-import CleanMacCore
-import CleanMacUI
 import Foundation
 import LargeFilesFeature
+import RocketMacCore
+import RocketMacUI
 import Testing
 
 @MainActor

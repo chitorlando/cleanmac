@@ -1,5 +1,5 @@
-import CleanMacUI
-import CleanMacCore
+import RocketMacUI
+import RocketMacCore
 import SwiftUI
 
 /// Checkbox above the task list that chooses or clears every task.

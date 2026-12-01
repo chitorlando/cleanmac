@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// "Skip for now" and "Continue", both always available: every permission is optional.

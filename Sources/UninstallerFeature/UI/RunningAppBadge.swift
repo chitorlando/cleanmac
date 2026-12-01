@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Marks an app that is open and therefore cannot be uninstalled yet.

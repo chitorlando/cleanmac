@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 import SecurityFeature
 
 /// Answers each tool with a configured output or failure. Other tools print nothing.

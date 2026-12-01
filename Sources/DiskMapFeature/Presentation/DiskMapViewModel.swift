@@ -1,6 +1,6 @@
-import CleanMacCore
 import Combine
 import Foundation
+import RocketMacCore
 
 /// Coordinates scanning, browsing, selection and removal for the disk map screen.
 ///

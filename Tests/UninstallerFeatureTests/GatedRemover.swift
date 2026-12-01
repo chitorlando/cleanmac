@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Removes nothing and holds every removal until `open()` is called, even if the task is cancelled.
 final class GatedRemover: ItemRemoving {

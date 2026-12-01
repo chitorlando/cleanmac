@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import SwiftUI
 
 /// How each scope is introduced in the list.
@@ -24,7 +24,7 @@ extension LaunchScope {
             Text(
                 "Shared by every user. Removing them needs an administrator, so here you can only show them in Finder.",
                 bundle: .module,
-                comment: "Description of the login items shared by every user, which CleanMac can't remove."
+                comment: "Description of the login items shared by every user, which RocketMac can't remove."
             )
         }
     }

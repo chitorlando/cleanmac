@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Reads every launchd property list in a set of folders.
 ///

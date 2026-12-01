@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Gives fixed readings of the Trash, one per read, and notes whether each was taken on the
 /// main thread.

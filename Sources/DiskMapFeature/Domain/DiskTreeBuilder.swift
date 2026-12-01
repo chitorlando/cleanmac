@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Builds the disk map of a folder from the files a walk finds, in any order.
 ///

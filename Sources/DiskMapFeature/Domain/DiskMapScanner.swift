@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Walks a folder in the background, reporting how much it has measured, and ends with the map of its contents.
 ///
@@ -32,7 +32,7 @@ public struct DiskMapScanner: DiskMapScanning {
     }
 
     /// - Parameters:
-    ///   - protectedFolders: Folders each scan leaves out until CleanMac has Full Disk Access.
+    ///   - protectedFolders: Folders each scan leaves out until RocketMac has Full Disk Access.
     ///   - makeWalker: The walker of a scan, given the folders it must skip with everything inside.
     public init(
         root: URL = FileManager.default.homeDirectoryForCurrentUser,

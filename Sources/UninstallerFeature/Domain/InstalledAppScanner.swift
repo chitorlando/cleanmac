@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Finds installed apps and their leftovers, then measures every app in parallel,
 /// reporting each one as soon as it is ready.

@@ -1,6 +1,6 @@
-import CleanMacCore
 import DuplicatesFeature
 import Foundation
+import RocketMacCore
 import Testing
 
 @MainActor

@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// One item of the focused folder: checkbox, icon in its branch's color, name with its number
@@ -74,7 +74,7 @@ struct DiskMapItemRow: View {
             Text(verbatim: "—")
                 .font(.callout)
                 .foregroundStyle(.secondary)
-                .accessibilityLabel(Text("Unknown size", bundle: .module, comment: "Size of a folder of the disk map that CleanMac couldn't look into, as VoiceOver reads it."))
+                .accessibilityLabel(Text("Unknown size", bundle: .module, comment: "Size of a folder of the disk map that RocketMac couldn't look into, as VoiceOver reads it."))
         } else {
             VStack(alignment: .trailing, spacing: 1) {
                 Text(node.size.formattedByteCount)

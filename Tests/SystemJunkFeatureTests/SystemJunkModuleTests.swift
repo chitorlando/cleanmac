@@ -1,6 +1,6 @@
-import CleanMacCore
-import CleanMacUI
 import Foundation
+import RocketMacCore
+import RocketMacUI
 import SystemJunkFeature
 import Testing
 

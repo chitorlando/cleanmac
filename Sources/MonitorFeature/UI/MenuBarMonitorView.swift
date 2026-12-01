@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// The menu of the monitor in the menu bar: processor and memory use, the space left on the
@@ -114,7 +114,7 @@ struct MenuBarMonitorView: View {
                 openApp()
             } label: {
                 Label {
-                    Text("Open CleanMac", bundle: .module, comment: "Button of the menu bar monitor that brings back the window of the app.")
+                    Text("Open RocketMac", bundle: .module, comment: "Button of the menu bar monitor that brings back the window of the app.")
                 } icon: {
                     Image(systemName: "macwindow")
                 }

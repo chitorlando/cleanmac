@@ -1,6 +1,6 @@
-import CleanMacCore
 import Foundation
 import os
+import RocketMacCore
 import SystemJunkFeature
 
 /// In-memory file tree: each folder maps to its children.

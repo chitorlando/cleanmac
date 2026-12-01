@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Steps the uninstaller screen goes through.
 public enum UninstallerPhase: Equatable, Sendable {

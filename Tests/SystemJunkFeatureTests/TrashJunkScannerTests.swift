@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 import SystemJunkFeature
 import Testing
 
@@ -31,7 +31,7 @@ struct TrashJunkScannerTests {
         #expect(details.map { volumeName(of: $0) } == [nil, "Backup Disk"])
     }
 
-    @Test func saysWhenMacOSKeepsCleanMacOutOfTheTrash() async throws {
+    @Test func saysWhenMacOSKeepsRocketMacOutOfTheTrash() async throws {
         let folder = try TemporaryFolder()
         try folder.makeFile("home/.Trash/report.pdf")
         try folder.setPermissions("home/.Trash", to: 0)

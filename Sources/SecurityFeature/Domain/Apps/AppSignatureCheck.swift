@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// How far the signature of one app can be trusted.
 public struct AppSignatureCheck: Identifiable, Hashable, Sendable {

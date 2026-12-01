@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Marks the copy suggested to keep, which "Select duplicates" leaves unmarked.

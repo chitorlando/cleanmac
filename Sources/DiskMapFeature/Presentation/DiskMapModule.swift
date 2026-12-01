@@ -1,7 +1,7 @@
-import CleanMacCore
-import CleanMacUI
 import Combine
 import Foundation
+import RocketMacCore
+import RocketMacUI
 import SwiftUI
 
 /// Entry point of the disk map feature for the app shell.

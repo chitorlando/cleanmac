@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// One item of the disk map, with the space it takes up and, for folders, what's inside.
 public struct DiskNode: Identifiable, Equatable, Sendable {

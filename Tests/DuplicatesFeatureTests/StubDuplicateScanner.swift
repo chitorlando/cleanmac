@@ -1,7 +1,7 @@
-import CleanMacCore
 import DuplicatesFeature
 import Foundation
 import os
+import RocketMacCore
 
 /// Emits a fixed list of scan events whatever the scope, optionally leaving the stream open,
 /// and remembers the scopes, the smallest sizes and the folders left out it was asked to scan.

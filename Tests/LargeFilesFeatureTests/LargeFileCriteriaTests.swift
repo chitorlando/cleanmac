@@ -1,6 +1,6 @@
-import CleanMacCore
 import Foundation
 import LargeFilesFeature
+import RocketMacCore
 import Testing
 
 struct LargeFileCriteriaTests {

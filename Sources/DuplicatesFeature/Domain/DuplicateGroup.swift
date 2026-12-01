@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Files with identical contents.
 ///

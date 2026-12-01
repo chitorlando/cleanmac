@@ -1,5 +1,5 @@
-import CleanMacCore
 import LoginItemsFeature
+import RocketMacCore
 import Testing
 
 @MainActor

@@ -158,7 +158,7 @@
       }
     },
     "Couldn’t be read" : {
-      "comment" : "Note on a folder of the disk map that CleanMac couldn't look into, such as one macOS keeps private.",
+      "comment" : "Note on a folder of the disk map that RocketMac couldn't look into, such as one macOS keeps private.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -212,13 +212,13 @@
         }
       }
     },
-    "For a complete map, give CleanMac Full Disk Access. Without it, macOS keeps some folders, such as Mail or Messages, out of the map." : {
+    "For a complete map, give RocketMac Full Disk Access. Without it, macOS keeps some folders, such as Mail or Messages, out of the map." : {
       "comment" : "Note on the disk map intro about the Full Disk Access permission.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Para un mapa completo, da a CleanMac Acceso total al disco. Sin él, macOS deja fuera del mapa algunas carpetas, como Mail o Mensajes."
+            "value" : "Para un mapa completo, da a RocketMac Acceso total al disco. Sin él, macOS deja fuera del mapa algunas carpetas, como Mail o Mensajes."
           }
         }
       }
@@ -407,13 +407,13 @@
         }
       }
     },
-    "Some folders couldn’t be read and count as empty. Full Disk Access lets CleanMac read most of them." : {
+    "Some folders couldn’t be read and count as empty. Full Disk Access lets RocketMac read most of them." : {
       "comment" : "Note under the size of a folder of the disk map when some folders inside it couldn't be read.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Algunas carpetas no se pudieron leer y cuentan como vacías. Con Acceso total al disco, CleanMac puede leer la mayoría."
+            "value" : "Algunas carpetas no se pudieron leer y cuentan como vacías. Con Acceso total al disco, RocketMac puede leer la mayoría."
           }
         }
       }
@@ -452,7 +452,7 @@
       }
     },
     "Unknown size" : {
-      "comment" : "Size of a folder of the disk map that CleanMac couldn't look into, as VoiceOver reads it.",
+      "comment" : "Size of a folder of the disk map that RocketMac couldn't look into, as VoiceOver reads it.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -525,13 +525,13 @@
         }
       }
     },
-    "macOS doesn’t let CleanMac look inside this folder, so its size is unknown. With Full Disk Access, CleanMac can read most folders like this one." : {
-      "comment" : "Tooltip on a folder of the disk map that CleanMac couldn't look into, such as one macOS keeps private.",
+    "macOS doesn’t let RocketMac look inside this folder, so its size is unknown. With Full Disk Access, RocketMac can read most folders like this one." : {
+      "comment" : "Tooltip on a folder of the disk map that RocketMac couldn't look into, such as one macOS keeps private.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS no deja que CleanMac mire dentro de esta carpeta, así que no se sabe cuánto ocupa. Con Acceso total al disco, CleanMac puede leer la mayoría de carpetas como esta."
+            "value" : "macOS no deja que RocketMac mire dentro de esta carpeta, así que no se sabe cuánto ocupa. Con Acceso total al disco, RocketMac puede leer la mayoría de carpetas como esta."
           }
         }
       }

@@ -1,5 +1,5 @@
-import CleanMacUI
 import Foundation
+import RocketMacUI
 import SwiftUI
 
 /// The entries of the context menu of an item, with a line between its groups.

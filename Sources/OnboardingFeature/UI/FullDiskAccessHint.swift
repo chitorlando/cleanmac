@@ -8,7 +8,7 @@ struct FullDiskAccessHint: View {
                 .foregroundStyle(.secondary)
                 .accessibilityHidden(true)
             Text(
-                "In the list, turn on CleanMac. If it isn’t there, add it with the + button.",
+                "In the list, turn on RocketMac. If it isn’t there, add it with the + button.",
                 bundle: .module,
                 comment: "Hint on how to grant Full Disk Access in System Settings."
             )

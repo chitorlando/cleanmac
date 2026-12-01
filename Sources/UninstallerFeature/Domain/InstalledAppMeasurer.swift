@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Measures an app bundle and its leftovers on disk.
 struct InstalledAppMeasurer: Sendable {

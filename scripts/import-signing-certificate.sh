@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Imports CleanMac's signing certificate into a keychain of its own and prints
+# Imports RocketMac's signing certificate into a keychain of its own and prints
 # the identity to sign with: the certificate's SHA-1 hash.
 #
 # Usage: CODESIGN_P12_PASSWORD=<password> import-signing-certificate.sh <certificate.p12> <new.keychain-db>

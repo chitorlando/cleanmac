@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Tells which listed apps are open, from the running apps the system reports.
 ///

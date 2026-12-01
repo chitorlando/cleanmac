@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 import SwiftUI
 
 /// When a launchd job runs, in words.

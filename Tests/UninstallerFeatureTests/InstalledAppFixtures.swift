@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 import UninstallerFeature
 
 /// Builds in-memory apps for presentation tests.

@@ -41,7 +41,7 @@ extension ProtectionCheck {
     /// Why the state of the protection matters, in plain words.
     var explanation: Text {
         guard state != .unknown else {
-            return Text("CleanMac couldn’t check how it’s set.", bundle: .module, comment: "Explanation of a protection whose state the security review couldn't tell.")
+            return Text("RocketMac couldn’t check how it’s set.", bundle: .module, comment: "Explanation of a protection whose state the security review couldn't tell.")
         }
         let isOn = state == .on
         switch kind {

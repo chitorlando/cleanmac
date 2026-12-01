@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// A launchd property list that starts something at login, at startup or in the background.
 public struct LoginItem: Identifiable, Hashable, Sendable {

@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Selection of copies that always leaves at least one copy of every group unmarked.
 ///

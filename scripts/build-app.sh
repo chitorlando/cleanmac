@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Builds CleanMac.app from the Swift package and signs it for local use.
+# Builds RocketMac.app from the Swift package and signs it for local use.
 #
 # Usage: build-app.sh [configuration] [architecture...]
 #
 # SIGN_IDENTITY picks the signing certificate, by name or SHA-1 hash. Without
 # it the app is signed ad hoc, which is all a local build needs. Releases use
-# CleanMac's self-signed certificate (see create-signing-certificate.sh).
+# RocketMac's self-signed certificate (see create-signing-certificate.sh).
 # SIGN_KEYCHAIN limits the search for that identity to one keychain file.
 #
 # Without architectures the app is built for this Mac only, which is the
@@ -17,7 +17,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 # shellcheck source=lib/sparkle.sh
 source "$ROOT/scripts/lib/sparkle.sh"
 CONFIGURATION="${1:-release}"
-APP_NAME="CleanMac"
+APP_NAME="RocketMac"
 APP_DIR="$ROOT/build/$APP_NAME.app"
 RESOURCES_DIR="$APP_DIR/Contents/Resources"
 

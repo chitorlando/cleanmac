@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Shown when no launchd property list was found.
@@ -12,7 +12,7 @@ struct LoginItemsNoneFoundView: View {
                 symbolName: "sparkles",
                 title: String(localized: "Nothing Found", bundle: .module, comment: "Title shown when no login items were found."),
                 subtitle: String(
-                    localized: "No app added login or background items that CleanMac can list. Apps can also add them in System Settings.",
+                    localized: "No app added login or background items that RocketMac can list. Apps can also add them in System Settings.",
                     bundle: .module,
                     comment: "Message shown when no login items were found."
                 ),

@@ -1,5 +1,5 @@
-import CleanMacUI
 import Foundation
+import RocketMacUI
 
 extension SizeBucket {
     /// Name of the range, starting at the smallest size the scan looks for, such as “50 MB to 100 MB”.

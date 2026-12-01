@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// One permission: icon, name, an optional badge, what it's for, its status and what to do.

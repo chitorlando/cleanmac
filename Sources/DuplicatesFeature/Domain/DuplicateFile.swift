@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// One copy inside a group of identical files.
 public struct DuplicateFile: Identifiable, Hashable, Sendable {

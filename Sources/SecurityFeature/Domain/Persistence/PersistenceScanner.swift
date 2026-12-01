@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Finds the login and background items that deserve a look.
 public protocol PersistenceScanning: Sendable {

@@ -1,7 +1,7 @@
-import CleanMacCore
 import Combine
 import Foundation
 import LargeFilesFeature
+import RocketMacCore
 import Testing
 
 /// What the view model does when another feature sends it a folder to look in, in each of its

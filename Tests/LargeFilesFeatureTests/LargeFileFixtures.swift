@@ -1,6 +1,6 @@
-import CleanMacCore
 import Foundation
 import LargeFilesFeature
+import RocketMacCore
 
 /// Builders for large files and fixed dates shared by the presentation tests.
 enum LargeFileFixtures {

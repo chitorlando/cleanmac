@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Memory in use out of the installed memory, split as Activity Monitor does, with the pressure.

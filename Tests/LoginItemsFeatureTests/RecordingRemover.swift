@@ -1,6 +1,6 @@
-import CleanMacCore
 import Foundation
 import os
+import RocketMacCore
 
 /// Removes nothing and remembers which URLs it was asked to remove.
 final class RecordingRemover: ItemRemoving {

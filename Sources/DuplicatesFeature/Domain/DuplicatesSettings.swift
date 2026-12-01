@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// What the user can choose about the duplicates scan.
 public enum DuplicatesSettings {

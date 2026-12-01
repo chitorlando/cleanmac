@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// A group of an app's items shown together in the detail pane:
 /// the app bundle first, then its leftovers grouped by kind.

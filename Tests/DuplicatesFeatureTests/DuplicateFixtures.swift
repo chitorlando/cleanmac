@@ -1,6 +1,6 @@
-import CleanMacCore
 import DuplicatesFeature
 import Foundation
+import RocketMacCore
 
 /// Builders for duplicate files and groups that never touch the disk.
 enum DuplicateFixtures {

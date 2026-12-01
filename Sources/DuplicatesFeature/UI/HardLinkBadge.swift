@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// Marks a copy whose file has another name on the disk, so removing it frees no space.

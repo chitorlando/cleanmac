@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// Steps the large files screen goes through.
 public enum LargeFilesPhase: Equatable, Sendable {

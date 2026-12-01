@@ -1,4 +1,4 @@
-import CleanMacUI
+import RocketMacUI
 import SwiftUI
 
 /// App list and details side by side, with the uninstall action below, which asks first.

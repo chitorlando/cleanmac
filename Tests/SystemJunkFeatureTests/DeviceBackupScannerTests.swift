@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 import SystemJunkFeature
 import Testing
 
@@ -75,7 +75,7 @@ struct DeviceBackupScannerTests {
         #expect(JunkCategory.deviceBackups.removal == .moveToTrash)
     }
 
-    @Test func saysWhenMacOSKeepsCleanMacOutOfTheBackups() async throws {
+    @Test func saysWhenMacOSKeepsRocketMacOutOfTheBackups() async throws {
         let folder = try TemporaryFolder()
         try folder.makeFile("\(backupsPath)/00008110-AAA/Manifest.db")
         try folder.setPermissions(backupsPath, to: 0)

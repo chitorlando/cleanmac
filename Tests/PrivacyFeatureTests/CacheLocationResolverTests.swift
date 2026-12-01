@@ -1,6 +1,6 @@
-import CleanMacCore
 import Foundation
 @testable import PrivacyFeature
+import RocketMacCore
 import Testing
 
 struct CacheLocationResolverTests {

@@ -1,5 +1,5 @@
-import CleanMacUI
 import Foundation
+import RocketMacUI
 
 extension UInt64 {
     /// This many bytes of memory as text, such as "9,5 GB".

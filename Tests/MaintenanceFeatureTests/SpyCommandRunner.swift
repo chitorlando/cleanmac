@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 
 /// Records every command it is asked to run, fails the ones whose executable is listed
 /// and answers the rest with their configured output.

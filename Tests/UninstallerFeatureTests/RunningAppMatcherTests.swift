@@ -1,5 +1,5 @@
-import CleanMacCore
 import Foundation
+import RocketMacCore
 import Testing
 @testable import UninstallerFeature
 

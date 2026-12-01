@@ -1,4 +1,4 @@
-import CleanMacCore
+import RocketMacCore
 
 /// First, cheap pass: only files of the same size can be identical.
 enum SizeGrouping {

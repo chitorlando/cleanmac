@@ -1,10 +1,10 @@
-import CleanMacCore
-import CleanMacUI
+import RocketMacCore
+import RocketMacUI
 import SwiftUI
 
 /// The Trash in the menu of the menu bar monitor: what it holds, and a button that empties it
 /// once the user confirms it in the dialog that asks before erasing anything for good.
-/// When CleanMac wasn't allowed to ask Finder to empty it, another button opens the
+/// When RocketMac wasn't allowed to ask Finder to empty it, another button opens the
 /// Automation settings, where the user allows it.
 ///
 /// Its status fades from one to the next. Once the Trash is empty, a small badge pops in and
@@ -59,9 +59,9 @@ struct MenuBarTrashCard: View {
             Text("Emptying the Trash…", bundle: .module, comment: "Shown in the menu bar monitor while Finder empties the Trash.")
         } else if trash.emptyingFailure == .finderAutomationDenied {
             Text(
-                "CleanMac isn’t allowed to ask Finder to empty the Trash.",
+                "RocketMac isn’t allowed to ask Finder to empty the Trash.",
                 bundle: .module,
-                comment: "Shown in the menu bar monitor when the Trash couldn’t be emptied because the user didn’t let CleanMac control Finder, above the button that opens the Automation settings."
+                comment: "Shown in the menu bar monitor when the Trash couldn’t be emptied because the user didn’t let RocketMac control Finder, above the button that opens the Automation settings."
             )
         } else if trash.emptyingFailure != nil {
             Text("The Trash couldn’t be emptied.", bundle: .module, comment: "Shown in the menu bar monitor when Finder couldn’t empty the Trash.")
@@ -69,7 +69,7 @@ struct MenuBarTrashCard: View {
             Text(
                 "Measuring the Trash needs Full Disk Access.",
                 bundle: .module,
-                comment: "Shown in the menu bar monitor when macOS keeps CleanMac out of the Trash, so its size is unknown."
+                comment: "Shown in the menu bar monitor when macOS keeps RocketMac out of the Trash, so its size is unknown."
             )
         } else if let size = trash.size {
             if size == 0 {
