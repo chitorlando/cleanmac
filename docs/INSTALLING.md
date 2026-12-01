@@ -49,11 +49,12 @@ autorización para que Finder mueva una app a la Papelera cuando uses esas funci
 
 La lista y finalidad de cada permiso están en [Permisos de macOS](../README.md#permisos-de-macos).
 
-Los permisos que concedas **se conservan al actualizar**: todas las versiones están
-firmadas con el mismo certificado, y macOS reconoce así que sigue siendo la misma app.
-Hay una excepción: si tenías la versión 0.1.0, que no usaba ese certificado, macOS
-te pedirá los permisos **una última vez** después de actualizar desde ella. Lo mismo
-ocurre al pasar de CleanMac a RocketMac (consulta [Si usabas CleanMac](#si-usabas-cleanmac)).
+Los permisos que concedas **se conservan al actualizar**: desde la 1.1.1 todas las
+versiones están firmadas con el mismo certificado, y macOS reconoce así que sigue
+siendo la misma app. Hay una excepción: si tenías la 1.1.0, firmada con el
+certificado anterior, macOS te pedirá los permisos **una última vez** después de
+actualizar desde ella. Lo mismo ocurre al pasar de CleanMac a RocketMac (consulta
+[Si usabas CleanMac](#si-usabas-cleanmac)).
 
 ## 4. Esperar avisos de actualizaciones
 

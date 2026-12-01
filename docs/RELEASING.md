@@ -78,7 +78,7 @@ gh secret set CODESIGN_P12_PASSWORD --repo chitorlando/rocketmac < ~/Desktop/Roc
 ```
 
 El script usa OpenSSL, no modifica el Llavero y nunca imprime la clave ni la
-contraseña. Crea «CleanMac Self-Signed», válido 20 años, como `.p12` protegido por
+contraseña. Crea «RocketMac Self-Signed», válido 20 años, como `.p12` protegido por
 una contraseña aleatoria que guarda junto a él (`.p12.password`, permisos 600).
 
 Guarda **los dos archivos** en una copia de seguridad sin conexión, por ejemplo en
@@ -126,9 +126,9 @@ las dos firmas debe seguir siendo la de la versión instalada.
 ### Cambio de nombre de CleanMac a RocketMac
 
 La app se llamaba CleanMac, con el identificador `io.github.cleanmac`, hasta la 1.0.0
-(build 1002). RocketMac cambió el nombre y el identificador, `io.github.rocketmac`, y
-conservó la clave EdDSA y el certificado, que sigue llamándose «CleanMac Self-Signed»:
-el nombre solo cambiaría con un certificado nuevo.
+(build 1002). RocketMac 1.1.0 cambió el nombre y el identificador, `io.github.rocketmac`,
+y conservó la clave EdDSA y el certificado «CleanMac Self-Signed». El certificado se
+cambió después, en la 1.1.1 (ver [Certificado de RocketMac](#certificado-de-rocketmac-111)).
 
 - **Sparkle de CleanMac no puede instalar RocketMac.** Al extraer la actualización
   busca la app nueva por el nombre o por el identificador de la instalada, y cambiaron
@@ -156,6 +156,20 @@ el nombre solo cambiaría con un certificado nuevo.
   marca para no repetirlo. El dominio antiguo no se modifica.
 - Las notas de la primera versión de RocketMac deben explicar el cambio a quien llega
   desde CleanMac: descargarla, conceder otra vez los permisos y borrar CleanMac.
+
+### Certificado de RocketMac (1.1.1)
+
+Hasta la 1.1.0, las versiones se firmaron con «CleanMac Self-Signed». La 1.1.1 es la
+primera firmada con «RocketMac Self-Signed», para que el nombre del firmante coincida
+con el de la app, por ejemplo en la sección Seguridad de RocketMac.
+
+- **La clave EdDSA no cambió**, así que Sparkle instala la 1.1.1 desde la 1.1.0 como
+  cualquier otra actualización (ver [Compatibilidad con Sparkle](#compatibilidad-con-sparkle)).
+- **Los permisos se piden una vez más.** El requisito designado incluye el hash del
+  certificado, así que quien actualiza desde la 1.1.0 vuelve a conceder Acceso total
+  al disco y la automatización de Finder. Las notas de la 1.1.1 lo avisan.
+- **Guarda también el certificado anterior** en la copia sin conexión. Ya no firma
+  ninguna versión, pero identifica las publicadas hasta la 1.1.0.
 
 ### Con un Developer ID
 
