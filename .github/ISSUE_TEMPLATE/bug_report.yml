@@ -1,0 +1,59 @@
+name: Error / Bug
+description: Algo no funciona como debería. / Something doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¿Es un fallo de seguridad? No lo publiques aquí: sigue [SECURITY.md](https://github.com/chitorlando/rocketmac/blob/main/SECURITY.md).
+        Is it a security issue? Don't post it here: follow [SECURITY.md](https://github.com/chitorlando/rocketmac/blob/main/SECURITY.md).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Qué pasó / What happened
+      description: Incluye el mensaje de error si salió alguno. / Include the error message, if any.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo / Steps to reproduce
+      placeholder: |
+        1. Abre Basura del sistema / Open System Junk
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Qué esperabas / What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de RocketMac / RocketMac version
+      description: En RocketMac → Acerca de RocketMac. / In RocketMac → About RocketMac.
+      placeholder: "1.1.1"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Versión de macOS / macOS version
+      placeholder: "15.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: chip
+    attributes:
+      label: Procesador / Processor
+      options:
+        - Apple silicon
+        - Intel
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Capturas o más detalles / Screenshots or more details
