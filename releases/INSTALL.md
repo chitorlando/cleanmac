@@ -8,9 +8,9 @@ y confirma la apertura. No necesitas desactivar Gatekeeper.
 
 Las siguientes versiones se pueden instalar desde **RocketMac → Buscar
 actualizaciones…**. Las descargas se verifican con la firma Ed25519 de Sparkle.
-Todas las versiones usan el mismo certificado de firma, así que los permisos que
-concedas, como Acceso total al disco, se conservan al actualizar. Desde la 0.1.0,
-macOS los pedirá una última vez.
+Desde la 1.1.1 todas las versiones usan el mismo certificado de firma, así que los
+permisos que concedas, como Acceso total al disco, se conservan al actualizar. Si
+vienes de la 1.1.0, macOS los pedirá una última vez.
 
 ¿Usabas CleanMac? RocketMac es su nuevo nombre y no puede instalarse desde CleanMac.
 Instala este DMG, abre RocketMac, que copia tus ajustes, concede otra vez Acceso total
@@ -31,9 +31,9 @@ You do not need to disable Gatekeeper.
 
 Future releases can be installed using **RocketMac → Check for Updates…**.
 Downloads are verified with Sparkle's Ed25519 signature.
-Every release is signed with the same certificate, so the permissions you grant,
-such as Full Disk Access, persist across updates. Coming from 0.1.0, macOS asks
-for them one last time.
+From 1.1.1 on, every release is signed with the same certificate, so the
+permissions you grant, such as Full Disk Access, persist across updates. Coming
+from 1.1.0, macOS asks for them one last time.
 
 Coming from CleanMac? RocketMac is its new name and can't be installed from
 CleanMac. Install this DMG, open RocketMac, which brings over your settings, grant

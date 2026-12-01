@@ -83,8 +83,9 @@ de la interfaz de usuario».
 La distribución es gratuita y no usa una cuenta de pago de Apple: la app está firmada
 con un certificado propio, sin Developer ID ni notarización. Si macOS bloquea la
 primera apertura, intenta abrirla y luego ve a **Ajustes del Sistema → Privacidad
-y seguridad → Abrir igualmente**. No necesitas desactivar Gatekeeper. Como todas las
-versiones usan el mismo certificado, los permisos que concedas se conservan al actualizar.
+y seguridad → Abrir igualmente**. No necesitas desactivar Gatekeeper. Desde la 1.1.1
+todas las versiones usan el mismo certificado, así que los permisos que concedas se
+conservan al actualizar.
 
 **[Guía de instalación y actualizaciones](docs/INSTALLING.md)**: instrucciones paso a
 paso, permisos opcionales y qué hacer si macOS bloquea la apertura o no aparece una actualización.
