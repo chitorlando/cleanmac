@@ -95,6 +95,8 @@ jobs:
           rm -f "$RUNNER_TEMP/signing.p12"
 
       - name: Create DMG
+        env:
+          PYTHON: python3
         run: ./scripts/build-dmg.sh
 
       - name: Sign update and generate appcast

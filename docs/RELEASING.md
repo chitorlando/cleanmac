@@ -213,8 +213,14 @@ conservar también entradas anteriores compatibles en el feed.
 make dmg
 ```
 
-Genera `build/RocketMac.dmg` universal sin certificado de Apple. Para volver a
-empaquetar una app ya compilada: `./scripts/build-dmg.sh`.
+Genera `build/RocketMac.dmg` universal sin certificado de Apple. La ventana de
+Finder lleva fondo Retina en español e inglés, iconos alineados con la dirección
+del arrastre y el paso de abrir la app instalada. `dmgbuild` y sus dependencias
+quedan fijados en `Support/DMG/requirements.txt`; el script los instala en un
+entorno de `build/`, incluido en el `.gitignore`.
+
+Para volver a empaquetar una app ya compilada: `./scripts/build-dmg.sh`.
+El script confirma la integridad de la imagen y conserva la firma de la app y Sparkle.
 
 Para ensayar la publicación con la clave del Llavero:
 
