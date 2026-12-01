@@ -17,9 +17,7 @@ umask 077
 # macOS's LibreSSL: its .p12 files import with `security`, unlike the default
 # encryption of OpenSSL 3 from Homebrew.
 OPENSSL=/usr/bin/openssl
-# The name of the certificate in the repository's secrets, created before the
-# app was renamed to RocketMac. Only the name of a new certificate would change.
-COMMON_NAME="CleanMac Self-Signed"
+COMMON_NAME="RocketMac Self-Signed"
 VALIDITY_DAYS=7300
 
 if [ $# -ne 1 ]; then
