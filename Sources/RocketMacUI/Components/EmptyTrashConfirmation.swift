@@ -10,7 +10,7 @@ struct EmptyTrashConfirmation: ViewModifier {
     let text: EmptyTrashConfirmationText
     let isPresented: Bool
     let onConfirm: () -> Void
-    let onDismiss: () -> Void
+    let onDismiss: @MainActor () -> Void
 
     func body(content: Content) -> some View {
         content.confirmationDialog(
@@ -46,7 +46,7 @@ public extension View {
         sizeToMove: Int64 = 0,
         isPresented: Bool,
         onConfirm: @escaping () -> Void,
-        onDismiss: @escaping () -> Void
+        onDismiss: @escaping @MainActor () -> Void
     ) -> some View {
         modifier(EmptyTrashConfirmation(
             text: EmptyTrashConfirmationText(trashSize: trashSize, itemsToMove: itemsToMove, sizeToMove: sizeToMove),

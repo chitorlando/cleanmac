@@ -11,7 +11,7 @@ struct TrashConfirmation: ViewModifier {
     let isPresented: Bool
     let message: Text
     let onConfirm: () -> Void
-    let onDismiss: () -> Void
+    let onDismiss: @MainActor () -> Void
 
     func body(content: Content) -> some View {
         content.confirmationDialog(title, isPresented: .dialog(isPresented: isPresented, onDismiss: onDismiss)) {
@@ -26,8 +26,9 @@ struct TrashConfirmation: ViewModifier {
 
 extension Binding where Value == Bool {
     /// Presents a dialog while `isPresented` is true. The dialog closes itself, after any of its
-    /// buttons or Escape, and only reports it to `onDismiss`.
-    static func dialog(isPresented: Bool, onDismiss: @escaping () -> Void) -> Binding<Bool> {
+    /// buttons or Escape, and only reports it to `onDismiss`, on the main actor like the view.
+    @MainActor
+    static func dialog(isPresented: Bool, onDismiss: @escaping @MainActor () -> Void) -> Binding<Bool> {
         Binding(
             get: { isPresented },
             set: { isPresented in
@@ -53,7 +54,7 @@ public extension View {
         isPresented: Bool,
         message: Text,
         onConfirm: @escaping () -> Void,
-        onDismiss: @escaping () -> Void
+        onDismiss: @escaping @MainActor () -> Void
     ) -> some View {
         modifier(TrashConfirmation(
             title: title,
@@ -72,7 +73,7 @@ public extension View {
         size: Int64,
         isPresented: Bool,
         onConfirm: @escaping () -> Void,
-        onDismiss: @escaping () -> Void
+        onDismiss: @escaping @MainActor () -> Void
     ) -> some View {
         trashConfirmation(
             Text(
