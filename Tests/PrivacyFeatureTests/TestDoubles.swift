@@ -1,7 +1,7 @@
-import RocketMacCore
 import Foundation
 import os
 import PrivacyFeature
+import RocketMacCore
 
 /// `BrowserCacheScanning` that returns fixed results.
 struct StubBrowserCacheScanner: BrowserCacheScanning {

@@ -1,5 +1,5 @@
-import RocketMacCore
 import CoreServices
+import RocketMacCore
 import Testing
 
 struct PermissionStatusTests {

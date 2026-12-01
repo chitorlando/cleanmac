@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// The cache folders found for one installed browser.
 public struct BrowserCaches: Identifiable, Hashable, Sendable {

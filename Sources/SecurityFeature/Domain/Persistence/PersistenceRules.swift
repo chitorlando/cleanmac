@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Decides which launchd items deserve a look.
 ///

@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Kept the way macOS keeps the languages a user prefers for an app: a list of language
 /// identifiers, the favorite first. No list is the system's choice.

@@ -1,5 +1,5 @@
-import RocketMacCore
 import Darwin
+import RocketMacCore
 import Testing
 
 struct DatalessFilePolicyTests {

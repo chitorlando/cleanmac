@@ -1,6 +1,6 @@
-import RocketMacCore
 import Combine
 import Foundation
+import RocketMacCore
 
 /// Coordinates scanning, selection and cleanup for the system junk screen.
 ///

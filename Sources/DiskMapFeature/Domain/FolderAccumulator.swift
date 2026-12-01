@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// A folder of the disk map while the walk is still filling it.
 ///

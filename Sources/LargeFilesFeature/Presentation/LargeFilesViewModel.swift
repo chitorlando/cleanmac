@@ -1,6 +1,6 @@
-import RocketMacCore
 import Combine
 import Foundation
+import RocketMacCore
 
 /// Coordinates scanning, filtering, selection and removal for the large files screen.
 ///

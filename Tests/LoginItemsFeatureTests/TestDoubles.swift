@@ -1,6 +1,6 @@
-import RocketMacCore
 import Foundation
 import LoginItemsFeature
+import RocketMacCore
 
 /// `LoginItemScanning` that returns fixed items.
 struct StubLoginItemScanner: LoginItemScanning {

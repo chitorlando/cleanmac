@@ -1,7 +1,7 @@
-import RocketMacCore
 import Combine
 import DuplicatesFeature
 import Foundation
+import RocketMacCore
 import Testing
 
 @MainActor

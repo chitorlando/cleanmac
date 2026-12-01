@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// A file that matches the large-file criteria, ready for the user to review.
 public struct LargeFile: Identifiable, Hashable, Sendable {

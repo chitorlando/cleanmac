@@ -1,6 +1,6 @@
-import RocketMacCore
 import Combine
 import Foundation
+import RocketMacCore
 
 /// The Trash in the menu of the menu bar monitor: how much it holds, read each time the menu
 /// opens, and a way to empty it.

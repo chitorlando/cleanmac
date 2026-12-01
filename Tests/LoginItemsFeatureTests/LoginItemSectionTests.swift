@@ -1,5 +1,5 @@
-import RocketMacCore
 import LoginItemsFeature
+import RocketMacCore
 import Testing
 
 struct LoginItemSectionTests {

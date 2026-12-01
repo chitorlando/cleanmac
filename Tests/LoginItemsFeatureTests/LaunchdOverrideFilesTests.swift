@@ -1,6 +1,6 @@
-import RocketMacCore
 import Foundation
 import LoginItemsFeature
+import RocketMacCore
 import Testing
 
 struct LaunchdOverrideFilesTests {

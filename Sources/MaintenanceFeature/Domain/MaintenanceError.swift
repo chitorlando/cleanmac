@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Why a maintenance task did not complete. The presentation layer turns it into user-facing text.
 public enum MaintenanceError: Error, Equatable, Sendable {

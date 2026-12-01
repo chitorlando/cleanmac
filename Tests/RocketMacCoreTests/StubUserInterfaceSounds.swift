@@ -1,5 +1,5 @@
-import RocketMacCore
 import os
+import RocketMacCore
 
 /// Tells whatever it's set to about the sound effects of the interface of macOS.
 final class StubUserInterfaceSounds: UserInterfaceSoundsReading {

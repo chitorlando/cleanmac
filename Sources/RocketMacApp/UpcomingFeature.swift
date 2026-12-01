@@ -1,5 +1,5 @@
-import RocketMacUI
 import Foundation
+import RocketMacUI
 
 /// A planned feature shown in the sidebar until it is implemented.
 struct UpcomingFeature: Identifiable {

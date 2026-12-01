@@ -1,5 +1,5 @@
-import RocketMacUI
 import Foundation
+import RocketMacUI
 import SwiftUI
 
 /// Feature module with only the data the sidebar reads, which records the items it's asked to show

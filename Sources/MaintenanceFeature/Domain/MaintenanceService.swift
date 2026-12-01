@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Runs the chosen maintenance tasks in order, continuing past individual failures.
 /// Administrator tasks share one password prompt: they run together as a single batch

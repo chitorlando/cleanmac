@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Why a login or background item deserves a look.
 public enum PersistenceConcern: Hashable, Sendable {

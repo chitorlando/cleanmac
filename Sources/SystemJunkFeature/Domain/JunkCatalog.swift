@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Every junk category RocketMac knows about and where to find it.
 public enum JunkCatalog {

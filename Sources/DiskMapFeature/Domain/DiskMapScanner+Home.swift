@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 public extension DiskMapScanner {
     /// Map of the current user's home folder, `~/Library` and hidden items included.

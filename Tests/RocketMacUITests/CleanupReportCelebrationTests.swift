@@ -1,6 +1,6 @@
+import Foundation
 import RocketMacCore
 import RocketMacUI
-import Foundation
 import Testing
 
 struct CleanupReportCelebrationTests {

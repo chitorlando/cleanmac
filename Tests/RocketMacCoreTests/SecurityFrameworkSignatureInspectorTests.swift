@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 import Testing
 
 /// Checks real signatures on disk, which every Mac has.

@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// The direct children of every leftover location, listed once and shared by all apps.
 public struct LibrarySnapshot: Sendable {

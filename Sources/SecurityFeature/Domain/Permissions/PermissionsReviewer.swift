@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Lists the apps allowed each sensitive permission.
 public protocol PermissionsReviewing: Sendable {

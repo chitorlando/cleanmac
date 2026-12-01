@@ -1,7 +1,7 @@
-import RocketMacCore
-import RocketMacUI
 import Combine
 import Foundation
+import RocketMacCore
+import RocketMacUI
 import SwiftUI
 
 /// Entry point of the duplicates feature for the app shell.

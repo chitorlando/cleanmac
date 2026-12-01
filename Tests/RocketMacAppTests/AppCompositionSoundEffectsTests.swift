@@ -1,7 +1,7 @@
+import Combine
 @testable import RocketMacApp
 import RocketMacCore
 import RocketMacUI
-import Combine
 import Testing
 
 @MainActor

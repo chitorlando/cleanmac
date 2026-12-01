@@ -1,5 +1,5 @@
-import RocketMacUI
 @testable import DiskMapFeature
+import RocketMacUI
 import SwiftUI
 import Testing
 

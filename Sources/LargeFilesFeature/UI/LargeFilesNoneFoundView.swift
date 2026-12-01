@@ -1,5 +1,5 @@
-import RocketMacUI
 import Foundation
+import RocketMacUI
 import SwiftUI
 
 /// Shown when the scan found no large files.

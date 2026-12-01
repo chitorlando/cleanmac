@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Goes through each part of the review in turn and gathers what they found.
 public struct SecurityReviewer: SecurityReviewing {

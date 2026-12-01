@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Which files count as large or old enough to be worth reviewing.
 public struct LargeFileCriteria: Sendable {

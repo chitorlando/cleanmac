@@ -1,6 +1,6 @@
+import Foundation
 import RocketMacCore
 @testable import RocketMacUI
-import Foundation
 import Testing
 
 /// The checks hold in any language the tests run in.

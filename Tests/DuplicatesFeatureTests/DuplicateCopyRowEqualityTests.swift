@@ -1,5 +1,5 @@
-import RocketMacUI
 @testable import DuplicatesFeature
+import RocketMacUI
 import SwiftUI
 import Testing
 

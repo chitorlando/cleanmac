@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Answers with predefined volumes, keyed by item path.
 struct FakeVolumeResolver: VolumeResolving {

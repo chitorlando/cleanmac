@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Runs every job as root from one AppleScript process. macOS asks for the administrator
 /// password at the first job and remembers it for the rest of the process, so the user

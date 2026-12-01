@@ -1,5 +1,5 @@
-import RocketMacCore
 import DuplicatesFeature
+import RocketMacCore
 import Testing
 
 struct DuplicateSelectionRuleTests {

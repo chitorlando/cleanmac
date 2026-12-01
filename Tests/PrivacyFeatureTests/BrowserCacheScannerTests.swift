@@ -1,6 +1,6 @@
-import RocketMacCore
 import Foundation
 import PrivacyFeature
+import RocketMacCore
 import Testing
 
 struct BrowserCacheScannerTests {

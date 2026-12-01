@@ -1,6 +1,6 @@
-import RocketMacCore
 import DuplicatesFeature
 import Foundation
+import RocketMacCore
 import Testing
 
 struct DuplicateScannerTests {

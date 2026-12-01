@@ -1,5 +1,5 @@
-@testable import RocketMacCore
 import Foundation
+@testable import RocketMacCore
 import Testing
 
 struct CleanupFailureClassifierTests {

@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Reads launchd's overrides from the property lists it keeps them in, which anyone can read
 /// and `launchctl print-disabled` lists: `disabled.<uid>.plist` for the agents of the user's

@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Finds and measures the cache folders of every installed browser in a catalog.
 ///

@@ -1,6 +1,6 @@
 import AppKit
-import RocketMacUI
 import OnboardingFeature
+import RocketMacUI
 import SwiftUI
 
 /// The window's content: the permissions onboarding when it's due or asked for, over the

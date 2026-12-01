@@ -1,5 +1,5 @@
-import RocketMacCore
 import Combine
+import RocketMacCore
 
 /// Records each sound effect a publisher sends from now on, in order, for as long as it's kept.
 @MainActor

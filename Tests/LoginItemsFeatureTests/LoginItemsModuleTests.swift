@@ -1,7 +1,7 @@
-import RocketMacCore
-import RocketMacUI
 import Foundation
 import LoginItemsFeature
+import RocketMacCore
+import RocketMacUI
 import Testing
 
 @MainActor

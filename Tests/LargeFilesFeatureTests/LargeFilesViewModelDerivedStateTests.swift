@@ -1,6 +1,6 @@
-import RocketMacCore
 import Foundation
 import LargeFilesFeature
+import RocketMacCore
 import Testing
 
 /// The size found, the visible files, the filter counts, the selected items and the "select

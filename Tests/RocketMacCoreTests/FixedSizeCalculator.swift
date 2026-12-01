@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Gives every item the same size and remembers what it measured.
 final class FixedSizeCalculator: SizeCalculating, @unchecked Sendable {

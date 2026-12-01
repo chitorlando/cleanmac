@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Walks the home folder, or one folder of it, in the background and reports the groups of
 /// identical files it contains.

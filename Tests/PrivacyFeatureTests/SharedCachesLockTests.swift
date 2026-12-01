@@ -1,6 +1,6 @@
-import RocketMacCore
 import Foundation
 import PrivacyFeature
+import RocketMacCore
 import Testing
 
 /// Caches listed under a browser can belong to another edition of it, with a bundle

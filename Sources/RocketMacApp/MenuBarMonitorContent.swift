@@ -1,5 +1,5 @@
-import RocketMacUI
 import MonitorFeature
+import RocketMacUI
 import SwiftUI
 
 /// The menu of the monitor in the menu bar, whose buttons bring back a main window, opening a

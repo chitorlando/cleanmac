@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 extension CleanupReport {
     /// What the cleanup did, in a sentence: the items it moved to the Trash, whether it emptied

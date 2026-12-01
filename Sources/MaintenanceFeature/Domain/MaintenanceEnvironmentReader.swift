@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Builds the `MaintenanceEnvironment` of this Mac from the file system.
 public struct MaintenanceEnvironmentReader: Sendable {

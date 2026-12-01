@@ -1,7 +1,7 @@
-import RocketMacCore
 import Foundation
 import LargeFilesFeature
 import os
+import RocketMacCore
 
 /// Emits a fixed list of scan events, optionally leaving the stream open, and remembers where
 /// it was asked to look, for which sizes and leaving out which folders.

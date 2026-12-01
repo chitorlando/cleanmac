@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Finds groups of identical files and reports them while it runs.
 ///

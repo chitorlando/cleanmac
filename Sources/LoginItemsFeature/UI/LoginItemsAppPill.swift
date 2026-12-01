@@ -1,6 +1,6 @@
+import Foundation
 import RocketMacCore
 import RocketMacUI
-import Foundation
 import SwiftUI
 
 /// `ScopePill` shown while the list is limited to the items of one app: the name of the app,

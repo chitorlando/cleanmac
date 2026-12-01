@@ -1,6 +1,6 @@
-import RocketMacUI
 import Combine
 import Foundation
+import RocketMacUI
 
 /// Which feature the window shows, changed from the sidebar or by a feature that opens another.
 @MainActor

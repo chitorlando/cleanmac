@@ -1,6 +1,6 @@
-import RocketMacCore
 import Foundation
 import LargeFilesFeature
+import RocketMacCore
 
 /// Emits the events a test sends it, when it sends them, so the test can look at the view
 /// model in the middle of a scan. Good for a single scan, wherever it looks.

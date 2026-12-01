@@ -1,6 +1,6 @@
-import RocketMacCore
 import Combine
 import Foundation
+import RocketMacCore
 
 /// Drives the permissions onboarding: shows it when it's due, keeps the status of each
 /// permission up to date and sends the user to the right place to grant it.

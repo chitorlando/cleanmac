@@ -1,6 +1,6 @@
-import RocketMacCore
 import Combine
 import Foundation
+import RocketMacCore
 import SwiftUI
 
 /// The monitor in the menu bar: an icon, with the processor use next to it when the user

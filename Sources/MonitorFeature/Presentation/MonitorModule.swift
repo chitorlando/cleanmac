@@ -1,8 +1,8 @@
 import AppKit
-import RocketMacCore
-import RocketMacUI
 import Combine
 import Foundation
+import RocketMacCore
+import RocketMacUI
 import SwiftUI
 
 /// Entry point of the monitor feature for the app shell.

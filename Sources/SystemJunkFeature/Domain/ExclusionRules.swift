@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Names of items that must never be offered for removal.
 public struct ExclusionRules: Sendable {

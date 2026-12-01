@@ -1,6 +1,6 @@
-import RocketMacCore
 import Foundation
 import LargeFilesFeature
+import RocketMacCore
 
 /// Visits records until told to stop, then signals that the walk ended.
 struct EndlessWalker: FileWalking {

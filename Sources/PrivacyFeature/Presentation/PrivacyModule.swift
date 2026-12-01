@@ -1,7 +1,7 @@
-import RocketMacCore
-import RocketMacUI
 import Combine
 import Foundation
+import RocketMacCore
+import RocketMacUI
 import SwiftUI
 
 /// Entry point of the privacy feature for the app shell.

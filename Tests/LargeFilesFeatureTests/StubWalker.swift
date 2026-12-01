@@ -1,6 +1,6 @@
-import RocketMacCore
 import Foundation
 import LargeFilesFeature
+import RocketMacCore
 
 /// Walks a fixed list of records, as if they were on disk.
 struct StubWalker: FileWalking {

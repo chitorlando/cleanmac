@@ -1,7 +1,7 @@
-import RocketMacCore
-import RocketMacUI
 import DuplicatesFeature
 import Foundation
+import RocketMacCore
+import RocketMacUI
 import Testing
 
 @MainActor

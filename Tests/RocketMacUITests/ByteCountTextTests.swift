@@ -1,5 +1,5 @@
-@testable import RocketMacUI
 import Foundation
+@testable import RocketMacUI
 import Testing
 
 struct ByteCountTextTests {

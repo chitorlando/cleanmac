@@ -1,5 +1,5 @@
-import RocketMacUI
 import Foundation
+import RocketMacUI
 import Testing
 
 struct ItemMenuTests {

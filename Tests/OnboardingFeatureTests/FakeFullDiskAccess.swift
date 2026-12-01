@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Answers what the test sets, and counts how often it was asked.
 final class FakeFullDiskAccess: FullDiskAccessChecking, @unchecked Sendable {

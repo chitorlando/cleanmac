@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 import UninstallerFeature
 
 /// In-memory file tree: each folder maps to its children.

@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Folders that a scan stays out of until RocketMac has Full Disk Access.
 ///

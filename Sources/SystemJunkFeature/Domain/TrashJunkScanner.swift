@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Offers the user's Trash bins: the one on this Mac and the ones on connected volumes.
 ///

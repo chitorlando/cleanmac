@@ -1,6 +1,6 @@
-import RocketMacCore
 import Combine
 import Foundation
+import RocketMacCore
 import SwiftUI
 
 /// Contract every feature implements to appear in the app.

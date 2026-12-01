@@ -1,5 +1,5 @@
-import RocketMacUI
 import Foundation
+import RocketMacUI
 import Testing
 
 /// The checks hold in any language the tests run in.

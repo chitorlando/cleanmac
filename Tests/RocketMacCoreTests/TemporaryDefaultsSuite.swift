@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// User defaults under a unique name, removed when the test ends, with the storage that reads them.
 @MainActor

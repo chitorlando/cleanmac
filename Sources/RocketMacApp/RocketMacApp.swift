@@ -1,7 +1,7 @@
-import RocketMacUI
 import Combine
 import MonitorFeature
 import OnboardingFeature
+import RocketMacUI
 import SwiftUI
 
 @main

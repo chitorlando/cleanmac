@@ -1,5 +1,5 @@
-import RocketMacUI
 import Foundation
+import RocketMacUI
 
 /// Records the file actions it's asked for instead of touching Finder, apps or the pasteboard.
 @MainActor

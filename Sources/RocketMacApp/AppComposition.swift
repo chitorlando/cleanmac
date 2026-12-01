@@ -1,5 +1,3 @@
-import RocketMacCore
-import RocketMacUI
 import Combine
 import DiskMapFeature
 import DuplicatesFeature
@@ -10,6 +8,8 @@ import MaintenanceFeature
 import MalwareFeature
 import MonitorFeature
 import PrivacyFeature
+import RocketMacCore
+import RocketMacUI
 import SecurityFeature
 import SystemJunkFeature
 import UninstallerFeature

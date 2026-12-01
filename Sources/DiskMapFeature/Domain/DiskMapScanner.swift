@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Walks a folder in the background, reporting how much it has measured, and ends with the map of its contents.
 ///

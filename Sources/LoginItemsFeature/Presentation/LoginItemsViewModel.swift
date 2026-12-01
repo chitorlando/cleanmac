@@ -1,6 +1,6 @@
-import RocketMacCore
 import Combine
 import Foundation
+import RocketMacCore
 
 /// Coordinates listing, selection and removal for the login items screen.
 ///

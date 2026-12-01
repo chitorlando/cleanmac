@@ -1,5 +1,5 @@
-import RocketMacCore
 import Combine
+import RocketMacCore
 import Testing
 
 @MainActor

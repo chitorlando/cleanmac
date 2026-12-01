@@ -1,6 +1,6 @@
+import MonitorFeature
 import RocketMacCore
 import RocketMacUI
-import MonitorFeature
 import Testing
 
 @MainActor

@@ -1,5 +1,5 @@
-import RocketMacUI
 import Foundation
+import RocketMacUI
 import SwiftUI
 
 /// The next steps for an item the review found: showing it in Finder and what the other

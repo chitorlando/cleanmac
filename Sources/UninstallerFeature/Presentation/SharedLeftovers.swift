@@ -1,5 +1,5 @@
-import RocketMacCore
 import Foundation
+import RocketMacCore
 
 /// Leftovers attributed to more than one installed app, such as the data of two copies
 /// of the same app. Removing them for one app would also remove them for the other.
