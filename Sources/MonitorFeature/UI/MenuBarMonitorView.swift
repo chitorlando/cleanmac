@@ -114,7 +114,7 @@ struct MenuBarMonitorView: View {
                 openApp()
             } label: {
                 Label {
-                    Text("Open CleanMac", bundle: .module, comment: "Button of the menu bar monitor that brings back the window of the app.")
+                    Text("Open RocketMac", bundle: .module, comment: "Button of the menu bar monitor that brings back the window of the app.")
                 } icon: {
                     Image(systemName: "macwindow")
                 }

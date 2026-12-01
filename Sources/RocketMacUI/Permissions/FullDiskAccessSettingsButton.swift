@@ -1,7 +1,7 @@
 import RocketMacCore
 import SwiftUI
 
-/// Button that opens the Full Disk Access pane of System Settings, where the user lets CleanMac
+/// Button that opens the Full Disk Access pane of System Settings, where the user lets RocketMac
 /// reach what macOS keeps it away from.
 public struct FullDiskAccessSettingsButton: View {
     @Environment(\.permissionSettings) private var permissionSettings

@@ -145,7 +145,7 @@
       }
     },
     "No Access" : {
-      "comment" : "Shown instead of the size of a junk category that macOS keeps CleanMac from reading.",
+      "comment" : "Shown instead of the size of a junk category that macOS keeps RocketMac from reading.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -342,13 +342,13 @@
         }
       }
     },
-    "macOS keeps CleanMac out of it until you give CleanMac Full Disk Access." : {
-      "comment" : "Note on a junk category that macOS keeps CleanMac from reading, next to the button that opens the Full Disk Access settings.",
+    "macOS keeps RocketMac out of it until you give RocketMac Full Disk Access." : {
+      "comment" : "Note on a junk category that macOS keeps RocketMac from reading, next to the button that opens the Full Disk Access settings.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS no deja entrar a CleanMac hasta que le des acceso total al disco."
+            "value" : "macOS no deja entrar a RocketMac hasta que le des acceso total al disco."
           }
         }
       }

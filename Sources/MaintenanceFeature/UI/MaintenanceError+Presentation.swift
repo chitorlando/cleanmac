@@ -30,7 +30,7 @@ extension MaintenanceError {
             )
         case .unreadableResult:
             String(
-                localized: "CleanMac couldn’t read the result of this task.",
+                localized: "RocketMac couldn’t read the result of this task.",
                 bundle: .module,
                 comment: "Result of a maintenance task whose outcome could not be determined."
             )

@@ -5,7 +5,7 @@ import SwiftUI
 /// words, and where to go from there.
 ///
 /// When macOS protected any of them, a button opens the Full Disk Access settings, which
-/// lets CleanMac move such items on the next try. When CleanMac wasn't allowed to control
+/// lets RocketMac move such items on the next try. When RocketMac wasn't allowed to control
 /// Finder, another one opens the Automation settings, where the user allows it.
 public struct CleanupFailureList: View {
     private static let maxListHeight: CGFloat = 160

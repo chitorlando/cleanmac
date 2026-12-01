@@ -1,4 +1,4 @@
-/// Permission to send Apple Events to Finder, which CleanMac uses to move protected apps to
+/// Permission to send Apple Events to Finder, which RocketMac uses to move protected apps to
 /// the Trash so they can be put back.
 public protocol FinderAutomationAuthorizing: Sendable {
     /// Current status. Never asks the user.

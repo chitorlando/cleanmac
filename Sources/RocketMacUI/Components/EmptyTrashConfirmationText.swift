@@ -2,7 +2,7 @@ import Foundation
 
 /// What the dialog that asks before emptying the Trash says.
 ///
-/// Emptying the Trash erases everything in it for good, not only what CleanMac measured, so
+/// Emptying the Trash erases everything in it for good, not only what RocketMac measured, so
 /// the dialog says so. When the same cleanup then moves other items to the Trash, it says
 /// that too, and that those can still be put back.
 public struct EmptyTrashConfirmationText: Equatable, Sendable {
@@ -12,7 +12,7 @@ public struct EmptyTrashConfirmationText: Equatable, Sendable {
     public let confirmTitle: String
 
     /// - Parameters:
-    ///   - trashSize: What the Trash holds, as CleanMac measured it, or `nil` when it couldn't,
+    ///   - trashSize: What the Trash holds, as RocketMac measured it, or `nil` when it couldn't,
     ///     such as without Full Disk Access.
     ///   - itemsToMove: How many items the cleanup moves to the Trash once it's empty.
     ///   - sizeToMove: What those items take up.
@@ -26,7 +26,7 @@ public struct EmptyTrashConfirmationText: Equatable, Sendable {
         } ?? String(
             localized: "Everything in the Trash is erased for good. You can’t undo this.",
             bundle: .module,
-            comment: "Message of the dialog that asks before emptying the Trash, when CleanMac couldn’t measure it."
+            comment: "Message of the dialog that asks before emptying the Trash, when RocketMac couldn’t measure it."
         )
         guard itemsToMove > 0 else {
             title = String(

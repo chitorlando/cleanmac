@@ -8,7 +8,7 @@ import Foundation
 public enum CleanupFailureClassifier {
     /// Codes that mean access was denied: `afpAccessDenied`, `errAEPrivilegeError` and `permErr`.
     static let protectedStatusCodes: Set<Int> = [-5000, -10004, -54]
-    /// Codes that mean CleanMac may not control Finder: `errAEEventNotPermitted`.
+    /// Codes that mean RocketMac may not control Finder: `errAEEventNotPermitted`.
     static let finderAutomationDeniedStatusCodes: Set<Int> = [-1743]
     /// Codes that mean the file is busy: `fBsyErr` and `afpObjectLocked`.
     static let inUseStatusCodes: Set<Int> = [-47, -5034]

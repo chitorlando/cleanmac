@@ -9,7 +9,7 @@ import Foundation
 /// macOS keeps apps out of the Trash until they have Full Disk Access, which the bin in the
 /// home folder tells. The bins on other volumes are only looked at with Full Disk Access:
 /// without it, looking inside an external or network volume makes macOS ask the user whether
-/// CleanMac may, and measuring must never bring up such a question.
+/// RocketMac may, and measuring must never bring up such a question.
 public struct TrashSizeReader: Sendable {
     /// Files Finder keeps in a bin for itself, which don't make it hold anything.
     private static let finderFiles: Set<String> = [".DS_Store", ".localized"]
@@ -38,7 +38,7 @@ public struct TrashSizeReader: Sendable {
         self.fullDiskAccess = fullDiskAccess
     }
 
-    /// The bins that hold something, or `.unreadable` when macOS keeps CleanMac out of the Trash.
+    /// The bins that hold something, or `.unreadable` when macOS keeps RocketMac out of the Trash.
     public func read() -> TrashUsage {
         let homeBin = TrashBin(url: home.appending(path: ".Trash", directoryHint: .isDirectory))
         guard let homeItems = items(in: homeBin) else { return .unreadable }
@@ -50,7 +50,7 @@ public struct TrashSizeReader: Sendable {
         return .readable(usages.filter { $0.size > 0 })
     }
 
-    /// What the bin holds: nothing when there's no such bin, or `nil` when macOS keeps CleanMac out.
+    /// What the bin holds: nothing when there's no such bin, or `nil` when macOS keeps RocketMac out.
     private func items(in bin: TrashBin) -> [URL]? {
         do {
             return try FileManager.default.contentsOfDirectory(at: bin.url, includingPropertiesForKeys: nil)

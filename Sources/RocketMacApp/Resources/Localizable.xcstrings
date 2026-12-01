@@ -122,13 +122,13 @@
         }
       }
     },
-    "Takes effect the next time you open CleanMac." : {
+    "Takes effect the next time you open RocketMac." : {
       "comment" : "Note under the language setting.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se aplica la próxima vez que abras CleanMac."
+            "value" : "Se aplica la próxima vez que abras RocketMac."
           }
         }
       }

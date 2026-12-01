@@ -7,15 +7,15 @@ extension CleanupFailureKind {
         switch self {
         case .protectedByMacOS:
             Text(
-                "macOS protects this item. Move it to the Trash yourself in Finder, or give CleanMac Full Disk Access and try again.",
+                "macOS protects this item. Move it to the Trash yourself in Finder, or give RocketMac Full Disk Access and try again.",
                 bundle: .module,
                 comment: "Why an item couldn't be moved to the Trash: macOS protects it, such as another app's container."
             )
         case .finderAutomationDenied:
             Text(
-                "CleanMac isn’t allowed to control Finder. Allow it in the Automation settings and try again.",
+                "RocketMac isn’t allowed to control Finder. Allow it in the Automation settings and try again.",
                 bundle: .module,
-                comment: "Why an item couldn't be moved to the Trash, or the Trash couldn't be emptied: the user didn't let CleanMac control Finder."
+                comment: "Why an item couldn't be moved to the Trash, or the Trash couldn't be emptied: the user didn't let RocketMac control Finder."
             )
         case .inUse:
             Text(

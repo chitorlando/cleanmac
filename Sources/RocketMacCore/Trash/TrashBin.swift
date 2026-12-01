@@ -25,10 +25,10 @@ public struct TrashBinUsage: Hashable, Sendable {
     }
 }
 
-/// What CleanMac can tell about the user's Trash.
+/// What RocketMac can tell about the user's Trash.
 public enum TrashUsage: Equatable, Sendable {
     /// The bins that hold something, the one in the home folder first.
     case readable([TrashBinUsage])
-    /// macOS keeps CleanMac out of the Trash until it has Full Disk Access, so its size is unknown.
+    /// macOS keeps RocketMac out of the Trash until it has Full Disk Access, so its size is unknown.
     case unreadable
 }

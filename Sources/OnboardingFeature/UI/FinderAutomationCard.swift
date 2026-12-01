@@ -12,9 +12,9 @@ struct FinderAutomationCard: View {
             symbolName: "folder.fill",
             title: Text("Finder Automation", bundle: .module, comment: "Name of the permission to control Finder."),
             explanation: Text(
-                "Lets CleanMac ask Finder to move protected apps to the Trash, so you can still put them back, and to empty the Trash when you ask.",
+                "Lets RocketMac ask Finder to move protected apps to the Trash, so you can still put them back, and to empty the Trash when you ask.",
                 bundle: .module,
-                comment: "Why CleanMac asks to control Finder."
+                comment: "Why RocketMac asks to control Finder."
             ),
             theme: theme
         ) {

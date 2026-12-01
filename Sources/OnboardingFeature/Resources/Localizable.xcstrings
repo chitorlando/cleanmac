@@ -56,35 +56,35 @@
         }
       }
     },
-    "In the list, turn on CleanMac. If it isn’t there, add it with the + button." : {
+    "In the list, turn on RocketMac. If it isn’t there, add it with the + button." : {
       "comment" : "Hint on how to grant Full Disk Access in System Settings.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "En la lista, activa CleanMac. Si no aparece, añádela con el botón +."
+            "value" : "En la lista, activa RocketMac. Si no aparece, añádela con el botón +."
           }
         }
       }
     },
-    "Lets CleanMac analyze and clean protected folders, such as other apps’ containers, Mail, Safari and Group Containers. Without it, those folders are skipped." : {
-      "comment" : "Why CleanMac asks for Full Disk Access.",
+    "Lets RocketMac analyze and clean protected folders, such as other apps’ containers, Mail, Safari and Group Containers. Without it, those folders are skipped." : {
+      "comment" : "Why RocketMac asks for Full Disk Access.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permite a CleanMac analizar y limpiar carpetas protegidas, como los contenedores de otras apps, Mail, Safari y los contenedores de grupo. Sin él, esas carpetas se omiten."
+            "value" : "Permite a RocketMac analizar y limpiar carpetas protegidas, como los contenedores de otras apps, Mail, Safari y los contenedores de grupo. Sin él, esas carpetas se omiten."
           }
         }
       }
     },
-    "Lets CleanMac ask Finder to move protected apps to the Trash, so you can still put them back, and to empty the Trash when you ask." : {
-      "comment" : "Why CleanMac asks to control Finder.",
+    "Lets RocketMac ask Finder to move protected apps to the Trash, so you can still put them back, and to empty the Trash when you ask." : {
+      "comment" : "Why RocketMac asks to control Finder.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permite a CleanMac pedir a Finder que mueva las apps protegidas a la Papelera, para que puedas devolverlas, y que vacíe la Papelera cuando se lo pidas."
+            "value" : "Permite a RocketMac pedir a Finder que mueva las apps protegidas a la Papelera, para que puedas devolverlas, y que vacíe la Papelera cuando se lo pidas."
           }
         }
       }
@@ -145,7 +145,7 @@
       }
     },
     "Recommended" : {
-      "comment" : "Badge on the permission CleanMac recommends.",
+      "comment" : "Badge on the permission RocketMac recommends.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -177,24 +177,24 @@
         }
       }
     },
-    "Two permissions let CleanMac analyze and clean without interruptions. Both are optional, and you can come back here from the CleanMac menu." : {
+    "Two permissions let RocketMac analyze and clean without interruptions. Both are optional, and you can come back here from the RocketMac menu." : {
       "comment" : "Introduction of the permissions screen.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dos permisos permiten a CleanMac analizar y limpiar sin interrupciones. Los dos son opcionales y puedes volver aquí desde el menú CleanMac."
+            "value" : "Dos permisos permiten a RocketMac analizar y limpiar sin interrupciones. Los dos son opcionales y puedes volver aquí desde el menú RocketMac."
           }
         }
       }
     },
-    "Welcome to CleanMac" : {
+    "Welcome to RocketMac" : {
       "comment" : "Title of the permissions screen on the first launch.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Te damos la bienvenida a CleanMac"
+            "value" : "Te damos la bienvenida a RocketMac"
           }
         }
       }

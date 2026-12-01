@@ -1,7 +1,7 @@
 import RocketMacUI
 import SwiftUI
 
-/// Full-window welcome that explains the permissions CleanMac uses and sends the user to grant
+/// Full-window welcome that explains the permissions RocketMac uses and sends the user to grant
 /// them. Each one is optional, so the user can always continue or skip.
 public struct PermissionsOnboardingView: View {
     @ObservedObject private var viewModel: PermissionsViewModel

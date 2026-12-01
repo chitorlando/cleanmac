@@ -1,7 +1,7 @@
 import RocketMacCore
 import SwiftUI
 
-/// Button that opens the Automation pane of System Settings, where the user lets CleanMac
+/// Button that opens the Automation pane of System Settings, where the user lets RocketMac
 /// control Finder.
 public struct AutomationSettingsButton: View {
     @Environment(\.permissionSettings) private var permissionSettings

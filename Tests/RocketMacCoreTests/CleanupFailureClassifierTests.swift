@@ -18,7 +18,7 @@ struct CleanupFailureClassifierTests {
         #expect(kind(CommandFailure(status: 1, message: "12:40: execution error: Finder got an error: A privilege violation occurred. (-10004)")) == .protectedByMacOS)
     }
 
-    /// Full Disk Access doesn't let CleanMac control Finder: only the Automation settings do.
+    /// Full Disk Access doesn't let RocketMac control Finder: only the Automation settings do.
     @Test func notBeingAllowedToControlFinderIsNotProtection() {
         #expect(kind(CommandFailure(status: 1, message: "execution error: Not authorized to send Apple events to Finder. (-1743)")) == .finderAutomationDenied)
         #expect(kind(NSError(domain: NSOSStatusErrorDomain, code: -1743)) == .finderAutomationDenied)
@@ -79,7 +79,7 @@ struct CleanupFailureReportTests {
         }
     }
 
-    /// Fails like Finder does when CleanMac may not control it.
+    /// Fails like Finder does when RocketMac may not control it.
     private struct DeniedEmptier: TrashEmptying {
         func emptyTrash() async throws {
             throw CommandFailure(status: 1, message: "execution error: Not authorized to send Apple events to Finder. (-1743)")
@@ -130,7 +130,7 @@ struct CleanupFailureReportTests {
         #expect([busy, CleanupFailure(item: container, kind: .protectedByMacOS, reason: "")].includesProtectedItems)
     }
 
-    /// Finder empties the Trash, so Full Disk Access for CleanMac wouldn't help.
+    /// Finder empties the Trash, so Full Disk Access for RocketMac wouldn't help.
     @Test func aProtectedTrashBinDoesNotCallForFullDiskAccess() {
         let bin = CleanupFailure(item: homeBin, kind: .protectedByMacOS, reason: "", isTrashBin: true)
 

@@ -3,7 +3,7 @@ import RocketMacUI
 import SwiftUI
 
 /// Expandable card for one category with its items. The ones an open browser is using are locked.
-/// A category macOS keeps CleanMac out of shows how to give it Full Disk Access instead.
+/// A category macOS keeps RocketMac out of shows how to give it Full Disk Access instead.
 struct JunkCategoryCard: View {
     let result: CategoryScanResult
     @ObservedObject var viewModel: SystemJunkViewModel
@@ -55,7 +55,7 @@ struct JunkCategoryCard: View {
             Spacer()
 
             if result.needsFullDiskAccess {
-                Text("No Access", bundle: .module, comment: "Shown instead of the size of a junk category that macOS keeps CleanMac from reading.")
+                Text("No Access", bundle: .module, comment: "Shown instead of the size of a junk category that macOS keeps RocketMac from reading.")
                     .font(.headline)
                     .foregroundStyle(.secondary)
             } else {

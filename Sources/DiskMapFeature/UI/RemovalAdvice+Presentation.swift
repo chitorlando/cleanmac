@@ -19,7 +19,7 @@ extension RemovalAdvice {
         case .useUninstaller:
             Text("Remove it with the Uninstaller", bundle: .module, comment: "Note on an app in the disk map, pointing to the Uninstaller feature.")
         case .unreadable:
-            Text("Couldn’t be read", bundle: .module, comment: "Note on a folder of the disk map that CleanMac couldn't look into, such as one macOS keeps private.")
+            Text("Couldn’t be read", bundle: .module, comment: "Note on a folder of the disk map that RocketMac couldn't look into, such as one macOS keeps private.")
         }
     }
 
@@ -46,9 +46,9 @@ extension RemovalAdvice {
             Text("Use the Uninstaller to remove this app together with the files it leaves behind.", bundle: .module, comment: "Tooltip on an app that can't be selected in the disk map.")
         case .unreadable:
             Text(
-                "macOS doesn’t let CleanMac look inside this folder, so its size is unknown. With Full Disk Access, CleanMac can read most folders like this one.",
+                "macOS doesn’t let RocketMac look inside this folder, so its size is unknown. With Full Disk Access, RocketMac can read most folders like this one.",
                 bundle: .module,
-                comment: "Tooltip on a folder of the disk map that CleanMac couldn't look into, such as one macOS keeps private."
+                comment: "Tooltip on a folder of the disk map that RocketMac couldn't look into, such as one macOS keeps private."
             )
         }
     }

@@ -14,7 +14,7 @@ struct ProtectedLeftoverBadge: View {
 
     private var explanation: Text {
         Text(
-            "macOS protects app containers. If CleanMac can’t move this item to the Trash, give it Full Disk Access or move the item yourself in Finder.",
+            "macOS protects app containers. If RocketMac can’t move this item to the Trash, give it Full Disk Access or move the item yourself in Finder.",
             bundle: .module,
             comment: "Explains the badge on an app's container that macOS protects."
         )

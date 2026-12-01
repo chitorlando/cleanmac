@@ -1,13 +1,13 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "%@ added no login or background items that CleanMac can list. Apps can also add them in System Settings." : {
+    "%@ added no login or background items that RocketMac can list. Apps can also add them in System Settings." : {
       "comment" : "Message shown when the app the login items are limited to has none. The argument is the name of the app.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ no ha añadido ítems de inicio o en segundo plano que CleanMac pueda listar. Las apps también pueden añadirlos en Ajustes del Sistema."
+            "value" : "%@ no ha añadido ítems de inicio o en segundo plano que RocketMac pueda listar. Las apps también pueden añadirlos en Ajustes del Sistema."
           }
         }
       }
@@ -305,13 +305,13 @@
         }
       }
     },
-    "No app added login or background items that CleanMac can list. Apps can also add them in System Settings." : {
+    "No app added login or background items that RocketMac can list. Apps can also add them in System Settings." : {
       "comment" : "Message shown when no login items were found.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ninguna app ha añadido ítems de inicio o en segundo plano que CleanMac pueda listar. Las apps también pueden añadirlos en Ajustes del Sistema."
+            "value" : "Ninguna app ha añadido ítems de inicio o en segundo plano que RocketMac pueda listar. Las apps también pueden añadirlos en Ajustes del Sistema."
           }
         }
       }
@@ -405,7 +405,7 @@
       }
     },
     "Shared by every user. Removing them needs an administrator, so here you can only show them in Finder." : {
-      "comment" : "Description of the login items shared by every user, which CleanMac can't remove.",
+      "comment" : "Description of the login items shared by every user, which RocketMac can't remove.",
       "localizations" : {
         "es" : {
           "stringUnit" : {

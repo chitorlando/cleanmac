@@ -105,7 +105,7 @@ struct SystemJunkViewModelTests {
         #expect(viewModel.selectedItems.count == 4)
     }
 
-    @Test func showsACategoryMacOSKeepsCleanMacOutOfWithNothingToSelect() async {
+    @Test func showsACategoryMacOSKeepsRocketMacOutOfWithNothingToSelect() async {
         let viewModel = makeViewModel(remover: remover, scanners: [
             StubJunkScanner(result: .unreadable(.userLogs)),
             StubJunkScanner(category: .userCaches, items: [])

@@ -64,7 +64,7 @@ extension MaintenanceTaskKind {
             String(
                 localized: "Spotlight is rebuilding its index in the background. Searches may be incomplete for a while.",
                 bundle: .module,
-                comment: "Result of a successful Spotlight reindex, which keeps working after CleanMac finishes."
+                comment: "Result of a successful Spotlight reindex, which keeps working after RocketMac finishes."
             )
         case .rebuildLaunchServices:
             String(localized: "App list refreshed.", bundle: .module, comment: "Result of a successful maintenance task.")

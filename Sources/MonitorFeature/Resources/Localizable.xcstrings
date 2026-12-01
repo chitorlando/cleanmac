@@ -108,35 +108,35 @@
         }
       }
     },
-    "CleanMac Monitor" : {
+    "RocketMac Monitor" : {
       "comment" : "Accessibility label of the icon of the monitor in the menu bar.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Monitor de CleanMac"
+            "value" : "Monitor de RocketMac"
           }
         }
       }
     },
-    "CleanMac isn’t allowed to ask Finder to empty the Trash." : {
-      "comment" : "Shown in the menu bar monitor when the Trash couldn’t be emptied because the user didn’t let CleanMac control Finder, above the button that opens the Automation settings.",
+    "RocketMac isn’t allowed to ask Finder to empty the Trash." : {
+      "comment" : "Shown in the menu bar monitor when the Trash couldn’t be emptied because the user didn’t let RocketMac control Finder, above the button that opens the Automation settings.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "CleanMac no tiene permiso para pedir a Finder que vacíe la Papelera."
+            "value" : "RocketMac no tiene permiso para pedir a Finder que vacíe la Papelera."
           }
         }
       }
     },
-    "CleanMac keeps running when you close its window, so the menu can bring it back." : {
+    "RocketMac keeps running when you close its window, so the menu can bring it back." : {
       "comment" : "Note under the setting that shows the monitor in the menu bar.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "CleanMac sigue abierto al cerrar su ventana, para que el menú pueda volver a mostrarla."
+            "value" : "RocketMac sigue abierto al cerrar su ventana, para que el menú pueda volver a mostrarla."
           }
         }
       }
@@ -208,7 +208,7 @@
       }
     },
     "Measuring the Trash needs Full Disk Access." : {
-      "comment" : "Shown in the menu bar monitor when macOS keeps CleanMac out of the Trash, so its size is unknown.",
+      "comment" : "Shown in the menu bar monitor when macOS keeps RocketMac out of the Trash, so its size is unknown.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -273,13 +273,13 @@
         }
       }
     },
-    "Open CleanMac" : {
+    "Open RocketMac" : {
       "comment" : "Button of the menu bar monitor that brings back the window of the app.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abrir CleanMac"
+            "value" : "Abrir RocketMac"
           }
         }
       }

@@ -1,4 +1,4 @@
-/// Whether the user gave CleanMac a privacy permission.
+/// Whether the user gave RocketMac a privacy permission.
 public enum PermissionStatus: Equatable, Sendable {
     case granted
     case denied

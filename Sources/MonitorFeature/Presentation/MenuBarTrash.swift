@@ -107,7 +107,7 @@ public final class MenuBarTrash: ObservableObject {
 }
 
 public extension MenuBarTrash {
-    /// The user's Trash, measured as macOS lets CleanMac and emptied by Finder.
+    /// The user's Trash, measured as macOS lets RocketMac and emptied by Finder.
     static func live() -> MenuBarTrash {
         let home = FileManager.default.homeDirectoryForCurrentUser
         return MenuBarTrash(

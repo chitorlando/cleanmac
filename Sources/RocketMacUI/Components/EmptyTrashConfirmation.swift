@@ -32,7 +32,7 @@ struct EmptyTrashConfirmation: ViewModifier {
 
 public extension View {
     /// Asks before emptying the Trash, which holds `trashSize` bytes, while `isPresented` is true.
-    /// A `nil` size, for a Trash CleanMac couldn't measure, leaves it out of the question. When
+    /// A `nil` size, for a Trash RocketMac couldn't measure, leaves it out of the question. When
     /// the cleanup then moves `itemsToMove` items that take up `sizeToMove` bytes to the Trash,
     /// it asks about both.
     ///

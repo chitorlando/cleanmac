@@ -4,7 +4,7 @@ import Foundation
 /// Offers the user's Trash bins: the one on this Mac and the ones on connected volumes.
 ///
 /// Cleaning them empties the Trash, which erases every bin at once and for good, so none is
-/// selected until the user chooses to. Without Full Disk Access, macOS keeps CleanMac out of
+/// selected until the user chooses to. Without Full Disk Access, macOS keeps RocketMac out of
 /// the Trash, and the category says so instead of showing it empty.
 public struct TrashJunkScanner: JunkScanner {
     private let reader: TrashSizeReader

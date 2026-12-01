@@ -3,7 +3,7 @@ import RocketMacUI
 import SwiftUI
 
 /// Says that some folders inside the focused one couldn't be read, so it takes up more than
-/// the map shows, with a way to give CleanMac Full Disk Access.
+/// the map shows, with a way to give RocketMac Full Disk Access.
 struct UnreadableFoldersNote: View {
     @Environment(\.permissionSettings) private var permissionSettings
 
@@ -11,7 +11,7 @@ struct UnreadableFoldersNote: View {
         HStack(alignment: .firstTextBaseline, spacing: 8) {
             Label {
                 Text(
-                    "Some folders couldn’t be read and count as empty. Full Disk Access lets CleanMac read most of them.",
+                    "Some folders couldn’t be read and count as empty. Full Disk Access lets RocketMac read most of them.",
                     bundle: .module,
                     comment: "Note under the size of a folder of the disk map when some folders inside it couldn't be read."
                 )

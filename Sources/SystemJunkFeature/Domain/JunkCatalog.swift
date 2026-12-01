@@ -1,7 +1,7 @@
 import RocketMacCore
 import Foundation
 
-/// Every junk category CleanMac knows about and where to find it.
+/// Every junk category RocketMac knows about and where to find it.
 public enum JunkCatalog {
     /// - Parameter fullDiskAccess: Tells whether the scan may look at the Trash of other volumes.
     public static func scanners(

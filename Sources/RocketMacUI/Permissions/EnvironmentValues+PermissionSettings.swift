@@ -6,7 +6,7 @@ private struct PermissionSettingsKey: EnvironmentKey {
 }
 
 public extension EnvironmentValues {
-    /// Opens the panes of System Settings where the user grants CleanMac access.
+    /// Opens the panes of System Settings where the user grants RocketMac access.
     /// Previews and tests can replace it.
     var permissionSettings: any PermissionSettingsOpening {
         get { self[PermissionSettingsKey.self] }

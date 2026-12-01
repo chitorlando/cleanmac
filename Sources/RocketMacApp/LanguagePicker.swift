@@ -11,7 +11,7 @@ struct LanguagePicker: View {
             AppSettings.language,
             in: preferences,
             title: Text("Language", bundle: .module, comment: "Setting of the app: the language it is shown in."),
-            note: Text("Takes effect the next time you open CleanMac.", bundle: .module, comment: "Note under the language setting.")
+            note: Text("Takes effect the next time you open RocketMac.", bundle: .module, comment: "Note under the language setting.")
         ) { language in
             language.title
         }

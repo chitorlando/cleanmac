@@ -36,10 +36,10 @@ struct SignatureClassifierTests {
         #expect(SignatureClassifier.classify(facts(.unreadable, issuedByApple: false), gatekeeper: nil) == .unknown)
     }
 
-    /// CleanMac itself is signed this way, and gets no exception.
+    /// RocketMac itself is signed this way, and gets no exception.
     @Test func classifiesSignaturesWithoutACertificateFromAppleAsUnverified() {
         #expect(SignatureClassifier.classify(facts(adHoc: true, issuedByApple: false), gatekeeper: nil) == .adHocOrSelfSigned)
-        #expect(SignatureClassifier.classify(facts(issuedByApple: false, subject: "CleanMac"), gatekeeper: .accepted) == .adHocOrSelfSigned)
+        #expect(SignatureClassifier.classify(facts(issuedByApple: false, subject: "RocketMac"), gatekeeper: .accepted) == .adHocOrSelfSigned)
     }
 
     @Test func letsGatekeeperDecideAboutDevelopersThatAreNotNotarized() {
@@ -73,7 +73,7 @@ struct SignatureClassifierTests {
         let subject = "Developer ID Application: Example Ltd (ABCDE12345)"
 
         #expect(SignatureClassifier.signer(of: facts(developerID: true, subject: subject)) == "Example Ltd (ABCDE12345)")
-        #expect(SignatureClassifier.signer(of: facts(issuedByApple: false, subject: "CleanMac")) == "CleanMac")
+        #expect(SignatureClassifier.signer(of: facts(issuedByApple: false, subject: "RocketMac")) == "RocketMac")
     }
 
     @Test func namesNoDeveloperForAppleOrTheAppStore() {

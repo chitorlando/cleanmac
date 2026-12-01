@@ -20,7 +20,7 @@ struct MenuBarSettings: View {
             in: preferences,
             title: Text("Show the monitor in the menu bar", bundle: .module, comment: "Setting of the app: whether the monitor has an icon and a menu in the menu bar."),
             note: Text(
-                "CleanMac keeps running when you close its window, so the menu can bring it back.",
+                "RocketMac keeps running when you close its window, so the menu can bring it back.",
                 bundle: .module,
                 comment: "Note under the setting that shows the monitor in the menu bar."
             )

@@ -21,6 +21,6 @@ struct MenuBarMonitorLabel: View {
 
     private var icon: some View {
         Image(systemName: MonitorModule.gaugeSymbolName)
-            .accessibilityLabel(Text("CleanMac Monitor", bundle: .module, comment: "Accessibility label of the icon of the monitor in the menu bar."))
+            .accessibilityLabel(Text("RocketMac Monitor", bundle: .module, comment: "Accessibility label of the icon of the monitor in the menu bar."))
     }
 }

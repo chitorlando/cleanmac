@@ -95,7 +95,7 @@ struct TrashSizeReaderTests {
         #expect(sizer.measured.map(\.lastPathComponent) == ["report.pdf"])
     }
 
-    @Test func reportsTheTrashAsUnreadableWhenMacOSKeepsCleanMacOut() throws {
+    @Test func reportsTheTrashAsUnreadableWhenMacOSKeepsRocketMacOut() throws {
         let folder = try TemporaryFolder()
         try folder.makeFile("home/.Trash/report.pdf")
         try folder.setPermissions("home/.Trash", to: 0)

@@ -512,13 +512,13 @@
         }
       }
     },
-    "macOS protects app containers. If CleanMac can’t move this item to the Trash, give it Full Disk Access or move the item yourself in Finder." : {
+    "macOS protects app containers. If RocketMac can’t move this item to the Trash, give it Full Disk Access or move the item yourself in Finder." : {
       "comment" : "Explains the badge on an app's container that macOS protects.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS protege los contenedores de las apps. Si CleanMac no puede mover este elemento a la Papelera, dale acceso total al disco o muévelo tú desde Finder."
+            "value" : "macOS protege los contenedores de las apps. Si RocketMac no puede mover este elemento a la Papelera, dale acceso total al disco o muévelo tú desde Finder."
           }
         }
       }

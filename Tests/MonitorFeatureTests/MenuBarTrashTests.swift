@@ -132,7 +132,7 @@ struct MenuBarTrashTests {
     }
 
     /// The menu then offers the Automation settings, not Full Disk Access, which wouldn't help.
-    @Test func tellsWhenCleanMacMayNotAskFinderToEmptyTheTrash() async {
+    @Test func tellsWhenRocketMacMayNotAskFinderToEmptyTheTrash() async {
         let denied = CommandFailure(status: 1, message: "execution error: Not authorized to send Apple events to Finder. (-1743)")
         let (trash, _) = makeTrash([MenuBarTrashFixtures.full], emptier: FakeTrashEmptier(error: denied))
         await trash.read()

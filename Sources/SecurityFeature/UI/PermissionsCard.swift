@@ -62,8 +62,8 @@ struct PermissionsCard: View {
 
     private var noteText: Text {
         review.availability == .unavailable
-            ? Text("macOS only lets apps with Full Disk Access read which apps have these permissions. Give CleanMac Full Disk Access to see them, then review again.", bundle: .module, comment: "Shown instead of the sensitive permissions when CleanMac doesn't have Full Disk Access.")
-            : Text("Some permissions couldn’t be read. Give CleanMac Full Disk Access to see them all, then review again.", bundle: .module, comment: "Shown above the sensitive permissions when only part of them could be read.")
+            ? Text("macOS only lets apps with Full Disk Access read which apps have these permissions. Give RocketMac Full Disk Access to see them, then review again.", bundle: .module, comment: "Shown instead of the sensitive permissions when RocketMac doesn't have Full Disk Access.")
+            : Text("Some permissions couldn’t be read. Give RocketMac Full Disk Access to see them all, then review again.", bundle: .module, comment: "Shown above the sensitive permissions when only part of them could be read.")
     }
 }
 

@@ -70,12 +70,12 @@ public struct CleanupFailure: Equatable, Sendable {
 
 public extension Sequence where Element == CleanupFailure {
     /// Whether any item failed because macOS protects it, so Full Disk Access may help. It
-    /// doesn't for a Trash bin, which Finder empties, not CleanMac.
+    /// doesn't for a Trash bin, which Finder empties, not RocketMac.
     var includesProtectedItems: Bool {
         contains { $0.kind == .protectedByMacOS && !$0.isTrashBin }
     }
 
-    /// Whether anything failed because CleanMac isn't allowed to control Finder, so allowing it
+    /// Whether anything failed because RocketMac isn't allowed to control Finder, so allowing it
     /// in the Automation settings may help.
     var includesFinderAutomationDenials: Bool {
         contains { $0.kind == .finderAutomationDenied }

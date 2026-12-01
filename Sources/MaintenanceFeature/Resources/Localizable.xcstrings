@@ -94,13 +94,13 @@
         }
       }
     },
-    "CleanMac couldn’t read the result of this task." : {
+    "RocketMac couldn’t read the result of this task." : {
       "comment" : "Result of a maintenance task whose outcome could not be determined.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "CleanMac no pudo leer el resultado de esta tarea."
+            "value" : "RocketMac no pudo leer el resultado de esta tarea."
           }
         }
       }
@@ -400,7 +400,7 @@
       }
     },
     "Spotlight is rebuilding its index in the background. Searches may be incomplete for a while." : {
-      "comment" : "Result of a successful Spotlight reindex, which keeps working after CleanMac finishes.",
+      "comment" : "Result of a successful Spotlight reindex, which keeps working after RocketMac finishes.",
       "localizations" : {
         "es" : {
           "stringUnit" : {

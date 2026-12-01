@@ -5,7 +5,7 @@ import Foundation
 /// each named after its device and date, and the newest one of each device marked as such.
 ///
 /// A backup may be the only copy of a device's data, so none is selected until the user picks
-/// it, and removing it moves it to the Trash. Without Full Disk Access, macOS keeps CleanMac
+/// it, and removing it moves it to the Trash. Without Full Disk Access, macOS keeps RocketMac
 /// out of the folder, and the category says so instead of showing it empty.
 public struct DeviceBackupScanner: JunkScanner {
     private let folder: URL

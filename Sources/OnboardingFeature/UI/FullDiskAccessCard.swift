@@ -4,7 +4,7 @@ import SwiftUI
 /// Full Disk Access: what it's for, a live status and the way to System Settings.
 ///
 /// While the card is on view, the status is checked every second and a half, so it turns
-/// green as soon as the user switches CleanMac on in System Settings.
+/// green as soon as the user switches RocketMac on in System Settings.
 struct FullDiskAccessCard: View {
     @ObservedObject var viewModel: PermissionsViewModel
     let theme: FeatureTheme
@@ -14,13 +14,13 @@ struct FullDiskAccessCard: View {
             symbolName: "externaldrive.fill",
             title: Text("Full Disk Access", bundle: .module, comment: "Name of the macOS permission."),
             explanation: Text(
-                "Lets CleanMac analyze and clean protected folders, such as other apps’ containers, Mail, Safari and Group Containers. Without it, those folders are skipped.",
+                "Lets RocketMac analyze and clean protected folders, such as other apps’ containers, Mail, Safari and Group Containers. Without it, those folders are skipped.",
                 bundle: .module,
-                comment: "Why CleanMac asks for Full Disk Access."
+                comment: "Why RocketMac asks for Full Disk Access."
             ),
             theme: theme
         ) {
-            StatusBadge(Text("Recommended", bundle: .module, comment: "Badge on the permission CleanMac recommends."), color: .green)
+            StatusBadge(Text("Recommended", bundle: .module, comment: "Badge on the permission RocketMac recommends."), color: .green)
         } status: {
             PermissionStatusLabel(state: viewModel.hasFullDiskAccess ? .on : .off)
             if !viewModel.hasFullDiskAccess {

@@ -16,6 +16,6 @@ public struct ExclusionRules: Sendable {
 
 public extension ExclusionRules {
     /// Caches that hold sync state or credentials, which are always kept (see
-    /// `SyncStateCaches`), and CleanMac's own.
+    /// `SyncStateCaches`), and RocketMac's own.
     static let standard = ExclusionRules(protectedNames: SyncStateCaches.names.union([AppIdentity.bundleIdentifier]))
 }

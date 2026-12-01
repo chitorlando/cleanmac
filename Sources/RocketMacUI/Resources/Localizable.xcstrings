@@ -160,13 +160,13 @@
         }
       }
     },
-    "CleanMac isn’t allowed to control Finder. Allow it in the Automation settings and try again." : {
-      "comment" : "Why an item couldn't be moved to the Trash, or the Trash couldn't be emptied: the user didn't let CleanMac control Finder.",
+    "RocketMac isn’t allowed to control Finder. Allow it in the Automation settings and try again." : {
+      "comment" : "Why an item couldn't be moved to the Trash, or the Trash couldn't be emptied: the user didn't let RocketMac control Finder.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "CleanMac no tiene permiso para controlar Finder. Permíteselo en los ajustes de Automatización y vuelve a intentarlo."
+            "value" : "RocketMac no tiene permiso para controlar Finder. Permíteselo en los ajustes de Automatización y vuelve a intentarlo."
           }
         }
       }
@@ -301,7 +301,7 @@
       }
     },
     "Everything in the Trash is erased for good. You can’t undo this." : {
-      "comment" : "Message of the dialog that asks before emptying the Trash, when CleanMac couldn’t measure it.",
+      "comment" : "Message of the dialog that asks before emptying the Trash, when RocketMac couldn’t measure it.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
@@ -775,13 +775,13 @@
         }
       }
     },
-    "macOS protects this item. Move it to the Trash yourself in Finder, or give CleanMac Full Disk Access and try again." : {
+    "macOS protects this item. Move it to the Trash yourself in Finder, or give RocketMac Full Disk Access and try again." : {
       "comment" : "Why an item couldn't be moved to the Trash: macOS protects it, such as another app's container.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS protege este elemento. Muévelo tú a la Papelera desde Finder, o da a CleanMac acceso total al disco y vuelve a intentarlo."
+            "value" : "macOS protege este elemento. Muévelo tú a la Papelera desde Finder, o da a RocketMac acceso total al disco y vuelve a intentarlo."
           }
         }
       }

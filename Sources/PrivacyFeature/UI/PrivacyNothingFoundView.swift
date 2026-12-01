@@ -2,7 +2,7 @@ import RocketMacUI
 import SwiftUI
 
 /// Shown when no caches were found. It doesn't say the browsers have none: Safari keeps most
-/// of its caches in its container, where CleanMac never looks.
+/// of its caches in its container, where RocketMac never looks.
 struct PrivacyNothingFoundView: View {
     let theme: FeatureTheme
     let onDone: () -> Void

@@ -1,4 +1,4 @@
-/// Every browser whose caches CleanMac cleans. Supporting another one is one more entry.
+/// Every browser whose caches RocketMac cleans. Supporting another one is one more entry.
 public enum BrowserCatalog {
     public static let browsers: [BrowserDefinition] = [
         BrowserDefinition(

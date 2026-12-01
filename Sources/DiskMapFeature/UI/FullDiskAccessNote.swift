@@ -10,7 +10,7 @@ struct FullDiskAccessNote: View {
         VStack(spacing: 8) {
             Label {
                 Text(
-                    "For a complete map, give CleanMac Full Disk Access. Without it, macOS keeps some folders, such as Mail or Messages, out of the map.",
+                    "For a complete map, give RocketMac Full Disk Access. Without it, macOS keeps some folders, such as Mail or Messages, out of the map.",
                     bundle: .module,
                     comment: "Note on the disk map intro about the Full Disk Access permission."
                 )

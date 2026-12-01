@@ -3,7 +3,7 @@ import RocketMacUI
 import SwiftUI
 
 /// One file of the focused app, flagged when another copy of the app shares it, or when
-/// macOS protects it. Protected items stay selectable: Full Disk Access lets CleanMac move them.
+/// macOS protects it. Protected items stay selectable: Full Disk Access lets RocketMac move them.
 struct AppItemRow: View {
     let item: CleanableItem
     /// macOS protects the item, as it does apps' containers.

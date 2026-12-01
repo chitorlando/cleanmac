@@ -1,6 +1,6 @@
 import Foundation
 
-/// Reads the keys CleanMac needs from a launchd property list, in XML or binary form.
+/// Reads the keys RocketMac needs from a launchd property list, in XML or binary form.
 public enum LaunchPlistParser {
     /// The job the property list declares, or `nil` when it isn't a dictionary with a `Label`.
     public static func job(from data: Data) -> LaunchJobDefinition? {

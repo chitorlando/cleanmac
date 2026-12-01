@@ -14,7 +14,7 @@ import Foundation
 /// - Files and folders that are only in the cloud, such as in iCloud Drive, are never
 ///   downloaded (see `DatalessFilePolicy`).
 /// - Folders it can't read, because macOS keeps them private or their permissions keep
-///   CleanMac out, are skipped, and reported to callers that ask for them.
+///   RocketMac out, are skipped, and reported to callers that ask for them.
 public struct FileSystemWalker: FileWalking {
     private static let resourceKeys: [URLResourceKey] = [
         .isRegularFileKey,

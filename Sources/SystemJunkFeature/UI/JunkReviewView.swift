@@ -7,7 +7,7 @@ import SwiftUI
 /// goes to the Trash afterwards.
 ///
 /// The caches an open browser is using are locked. Which browsers are open is checked again
-/// whenever an app opens or quits, since the user quits them outside CleanMac.
+/// whenever an app opens or quits, since the user quits them outside RocketMac.
 struct JunkReviewView: View {
     @ObservedObject var viewModel: SystemJunkViewModel
     let theme: FeatureTheme

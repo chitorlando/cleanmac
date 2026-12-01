@@ -281,13 +281,13 @@
         }
       }
     },
-    "CleanMac couldn’t check how it’s set." : {
+    "RocketMac couldn’t check how it’s set." : {
       "comment" : "Explanation of a protection whose state the security review couldn't tell.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "CleanMac no ha podido comprobar su estado."
+            "value" : "RocketMac no ha podido comprobar su estado."
           }
         }
       }
@@ -798,13 +798,13 @@
         }
       }
     },
-    "Some permissions couldn’t be read. Give CleanMac Full Disk Access to see them all, then review again." : {
+    "Some permissions couldn’t be read. Give RocketMac Full Disk Access to see them all, then review again." : {
       "comment" : "Shown above the sensitive permissions when only part of them could be read.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se han podido leer algunos permisos. Da a CleanMac Acceso total al disco para verlos todos y vuelve a revisar."
+            "value" : "No se han podido leer algunos permisos. Da a RocketMac Acceso total al disco para verlos todos y vuelve a revisar."
           }
         }
       }
@@ -952,13 +952,13 @@
         }
       }
     },
-    "macOS only lets apps with Full Disk Access read which apps have these permissions. Give CleanMac Full Disk Access to see them, then review again." : {
-      "comment" : "Shown instead of the sensitive permissions when CleanMac doesn't have Full Disk Access.",
+    "macOS only lets apps with Full Disk Access read which apps have these permissions. Give RocketMac Full Disk Access to see them, then review again." : {
+      "comment" : "Shown instead of the sensitive permissions when RocketMac doesn't have Full Disk Access.",
       "localizations" : {
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS solo deja que las apps con Acceso total al disco lean qué apps tienen estos permisos. Da a CleanMac Acceso total al disco para verlos y vuelve a revisar."
+            "value" : "macOS solo deja que las apps con Acceso total al disco lean qué apps tienen estos permisos. Da a RocketMac Acceso total al disco para verlos y vuelve a revisar."
           }
         }
       }

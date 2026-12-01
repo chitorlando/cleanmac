@@ -1,4 +1,4 @@
-/// A browser CleanMac knows, where it keeps its caches and which apps may be using them.
+/// A browser RocketMac knows, where it keeps its caches and which apps may be using them.
 public struct BrowserDefinition: Identifiable, Hashable, Sendable {
     public let name: String
     public let bundleID: String
