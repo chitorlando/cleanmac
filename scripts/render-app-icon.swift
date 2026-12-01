@@ -3,12 +3,13 @@
 //
 // Usage: swift scripts/render-app-icon.swift <output.png>
 //
-// The icon is a rocket lifting off toward the top right, for a Mac that goes faster once
-// it's optimized. It follows the app's visual language: a dark canvas lit by teal glows, a
-// white hull with a nose cone, fins and window in the mint of FeatureTheme.systemJunk, and a flame
-// in the warm colors of maintenance and large files that leaves a glowing trail and a few
-// speed lines behind. The rocket stands alone on the canvas, with bold shapes and no stars
-// around it, so it still reads at 16 px.
+// The icon is a rocket at launch, pointing straight up, for a Mac that goes faster once it's
+// optimized. It follows the app's visual language: a dark canvas lit by teal glows, a white
+// hull with a nose cone, fins and window in the mint of FeatureTheme.systemJunk, and a flame
+// in the warm colors of maintenance that pushes down into a cartoon cloud of smoke, lighting
+// the puffs nearest to it. The rocket, the flame and a few big puffs are bold shapes with no
+// stars around them, so at 16 px the icon still reads as a white rocket on a white cloud
+// with an orange spark between them.
 import AppKit
 import SwiftUI
 
@@ -25,7 +26,10 @@ enum IconColors {
     static let flameCore = Color(red: 1.00, green: 0.96, blue: 0.52)
     static let flameAmber = Color(red: 1.00, green: 0.75, blue: 0.25)
     static let flameOrange = Color(red: 1.00, green: 0.57, blue: 0.16)
-    static let flameMagenta = Color(red: 1.00, green: 0.50, blue: 0.87)
+    static let smokeLight = Color(red: 0.98, green: 0.98, blue: 1.00)
+    static let smokeShade = Color(red: 0.80, green: 0.81, blue: 0.88)
+    static let smokeFar = Color(red: 0.66, green: 0.68, blue: 0.78)
+    static let smokeGlow = Color(red: 1.00, green: 0.70, blue: 0.38)
     static let brand = LinearGradient(colors: [primary, secondary], startPoint: .topLeading, endPoint: .bottomTrailing)
 }
 
@@ -42,10 +46,6 @@ struct RocketSpace {
 
     /// A gradient that runs down the rocket's axis from `top` to `bottom`, rather than across
     /// the whole design space as a shape's fill does.
-    static func gradient(_ stops: [Gradient.Stop], from top: CGFloat, to bottom: CGFloat) -> LinearGradient {
-        LinearGradient(stops: stops, startPoint: UnitPoint(x: 0.5, y: top / 300), endPoint: UnitPoint(x: 0.5, y: bottom / 300))
-    }
-
     static func gradient(_ colors: [Color], from top: CGFloat, to bottom: CGFloat) -> LinearGradient {
         LinearGradient(colors: colors, startPoint: UnitPoint(x: 0.5, y: top / 300), endPoint: UnitPoint(x: 0.5, y: bottom / 300))
     }
@@ -125,47 +125,33 @@ struct Disc: Shape {
     }
 }
 
-/// A teardrop down the rocket's axis, `width` units wide at `top` and pointed at `tip`.
+/// A teardrop down the rocket's axis: it leaves the nozzle narrower, swells to `width` units
+/// and narrows to a point at `tip`.
 struct Flame: Shape {
-    var top: CGFloat = 158
     let width: CGFloat
     let tip: CGFloat
+
+    private let top: CGFloat = 158
 
     func path(in rect: CGRect) -> Path {
         let space = RocketSpace(rect: rect)
         let half = width / 2
         let length = tip - top
         var path = Path()
-        path.move(to: space.point(50 - half, top))
+        path.move(to: space.point(50 - half * 0.6, top))
         path.addCurve(
             to: space.point(50, tip),
-            control1: space.point(50 - half * 1.15, top + length * 0.45),
-            control2: space.point(50 - half * 0.35, top + length * 0.8)
+            control1: space.point(50 - half * 1.25, top + length * 0.3),
+            control2: space.point(50 - half * 0.55, top + length * 0.75)
         )
         path.addCurve(
-            to: space.point(50 + half, top),
-            control1: space.point(50 + half * 0.35, top + length * 0.8),
-            control2: space.point(50 + half * 1.15, top + length * 0.45)
+            to: space.point(50 + half * 0.6, top),
+            control1: space.point(50 + half * 0.55, top + length * 0.75),
+            control2: space.point(50 + half * 1.25, top + length * 0.3)
         )
-        path.addQuadCurve(to: space.point(50 - half, top), control: space.point(50, top - 8))
+        path.addQuadCurve(to: space.point(50 - half * 0.6, top), control: space.point(50, top - 6))
         path.closeSubpath()
         return path
-    }
-}
-
-/// A rounded streak along the rocket's axis, from `top` down to `bottom`, centered on `x`.
-struct Streak: Shape {
-    let x: CGFloat
-    let top: CGFloat
-    let bottom: CGFloat
-    let width: CGFloat
-
-    func path(in rect: CGRect) -> Path {
-        let space = RocketSpace(rect: rect)
-        let topLeft = space.point(x - width / 2, top)
-        let bottomRight = space.point(x + width / 2, bottom)
-        let frame = CGRect(x: topLeft.x, y: topLeft.y, width: bottomRight.x - topLeft.x, height: bottomRight.y - topLeft.y)
-        return Path(roundedRect: frame, cornerRadius: frame.width / 2)
     }
 }
 
@@ -199,59 +185,119 @@ struct Rocket: View {
     }
 }
 
-/// The flame, the glowing trail it leaves and the speed lines beside it.
+/// The flame and its glow.
 struct Exhaust: View {
     var body: some View {
         ZStack {
-            trail
-            speedLines
-            Flame(width: 56, tip: 250).fill(IconColors.flameOrange.opacity(0.45)).blur(radius: 36)
-            Flame(width: 40, tip: 236).fill(IconColors.flameOrange).blur(radius: 18)
-            Flame(width: 30, tip: 226).fill(RocketSpace.gradient([IconColors.flameCore, IconColors.flameAmber, IconColors.flameOrange], from: 160, to: 226))
-            Flame(width: 17, tip: 200).fill(RocketSpace.gradient([.white, IconColors.flameCore], from: 160, to: 200))
+            Flame(width: 74, tip: 262).fill(IconColors.flameOrange.opacity(0.55)).blur(radius: 34)
+            Flame(width: 50, tip: 250).fill(IconColors.flameOrange).blur(radius: 14)
+            Flame(width: 42, tip: 244).fill(RocketSpace.gradient([IconColors.flameCore, IconColors.flameAmber, IconColors.flameOrange], from: 160, to: 230))
+            Flame(width: 24, tip: 212).fill(RocketSpace.gradient([.white, IconColors.flameCore], from: 160, to: 212))
         }
-    }
-
-    private var trail: some View {
-        Flame(top: 170, width: 34, tip: 285)
-            .fill(RocketSpace.gradient(
-                [
-                    .init(color: IconColors.flameOrange.opacity(0.95), location: 0),
-                    .init(color: IconColors.flameMagenta.opacity(0.55), location: 0.5),
-                    .init(color: .clear, location: 1)
-                ],
-                from: 170,
-                to: 275
-            ))
-            .blur(radius: 18)
-    }
-
-    private var speedLines: some View {
-        ZStack {
-            speedLine(x: 8, top: 158, bottom: 230)
-            speedLine(x: 92, top: 176, bottom: 232)
-        }
-    }
-
-    private func speedLine(x: CGFloat, top: CGFloat, bottom: CGFloat) -> some View {
-        Streak(x: x, top: top, bottom: bottom, width: 8)
-            .fill(RocketSpace.gradient([.white.opacity(0.8), IconColors.primary.opacity(0.45), .clear], from: top, to: bottom))
     }
 }
 
-/// The rocket with its exhaust, tilted to fly toward the top right.
+/// The rocket with its flame, upright and centered, a little above the middle of the icon.
 struct Mark: View {
-    /// The size of the rocket's design space, 3.2 px per unit.
-    private let size = CGSize(width: 320, height: 960)
+    /// The size of the rocket's design space, 2.7 px per unit.
+    private let size = CGSize(width: 270, height: 810)
 
     var body: some View {
         ZStack {
             Exhaust()
-            Rocket().shadow(color: .black.opacity(0.35), radius: 16, x: 10, y: 0)
+            Rocket().shadow(color: .black.opacity(0.35), radius: 16, x: 8, y: 8)
         }
         .frame(width: size.width, height: size.height)
-        .rotationEffect(.degrees(45))
-        .offset(x: -98, y: 98)
+        .offset(y: 51)
+    }
+}
+
+/// One round puff of smoke, in the 824 pt space of the icon's body.
+struct Puff {
+    let x: CGFloat
+    let y: CGFloat
+    let radius: CGFloat
+
+    func circle(in rect: CGRect) -> CGRect {
+        let scale = rect.width / 824
+        return CGRect(
+            x: rect.minX + (x - radius) * scale,
+            y: rect.minY + (y - radius) * scale,
+            width: radius * 2 * scale,
+            height: radius * 2 * scale
+        )
+    }
+
+    /// Lit from the top and shaded toward the bottom of this puff, not of the whole cloud.
+    func shading(_ colors: [Color]) -> LinearGradient {
+        LinearGradient(
+            colors: colors,
+            startPoint: UnitPoint(x: x / 824, y: (y - radius) / 824),
+            endPoint: UnitPoint(x: x / 824, y: (y + radius) / 824)
+        )
+    }
+}
+
+/// A cloud made of overlapping puffs.
+struct SmokeCloud: Shape {
+    let puffs: [Puff]
+
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        for puff in puffs {
+            path.addEllipse(in: puff.circle(in: rect))
+        }
+        return path
+    }
+}
+
+/// The launch cloud: puffs that spread sideways from under the flame, bigger at the base and
+/// toward the edges, with the flame's glow on the top of the nearest ones.
+struct Smoke: View {
+    /// The puffs behind, higher up and darker, which the front puffs overlap.
+    private let back = [
+        Puff(x: 120, y: 610, radius: 125),
+        Puff(x: 704, y: 610, radius: 125),
+        Puff(x: 270, y: 660, radius: 100),
+        Puff(x: 554, y: 660, radius: 100)
+    ]
+
+    /// The puffs in front, from the one the flame pushes into out to the big ones at the base.
+    private let front = [
+        Puff(x: 412, y: 740, radius: 92),
+        Puff(x: 40, y: 770, radius: 170),
+        Puff(x: 784, y: 770, radius: 170),
+        Puff(x: 240, y: 800, radius: 150),
+        Puff(x: 584, y: 800, radius: 150),
+        Puff(x: 412, y: 840, radius: 150)
+    ]
+
+    var body: some View {
+        ZStack {
+            puffs(back, colors: [IconColors.smokeLight, IconColors.smokeFar])
+            puffs(front, colors: [IconColors.smokeLight, IconColors.smokeShade])
+            RadialGradient(
+                stops: [
+                    .init(color: IconColors.flameAmber, location: 0),
+                    .init(color: IconColors.smokeGlow.opacity(0.75), location: 0.35),
+                    .init(color: IconColors.smokeGlow.opacity(0), location: 1)
+                ],
+                center: UnitPoint(x: 0.5, y: 650.0 / 824),
+                startRadius: 0,
+                endRadius: 190
+            )
+            .clipShape(SmokeCloud(puffs: back + front))
+        }
+    }
+
+    private func puffs(_ puffs: [Puff], colors: [Color]) -> some View {
+        ZStack {
+            ForEach(puffs.indices, id: \.self) { index in
+                SmokeCloud(puffs: [puffs[index]])
+                    .fill(puffs[index].shading(colors))
+                    .shadow(color: IconColors.canvasBottom.opacity(0.22), radius: 10, y: -6)
+            }
+        }
     }
 }
 
@@ -265,6 +311,7 @@ struct IconBody: View {
             glow(IconColors.secondary, at: .topTrailing, radius: 620, opacity: 0.35)
             glow(IconColors.deepTeal, at: .bottomLeading, radius: 600, opacity: 0.35)
             Mark()
+            Smoke()
         }
         .frame(width: 824, height: 824)
         .clipShape(shape)
